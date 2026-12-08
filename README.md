@@ -1,2 +1,35 @@
-# ztip-llm-interrogation-protocol
-Zero-Trust Interrogation Protocol — arXiv preprint v2.0
+# ZTIP: Zero-Trust Interrogation Protocol
+
+**An AI assurance framework for accurate, defensible, and auditable AI decision support.**
+
+Author: James Merrill · Version 1.0 · December 2026
+
+📄 **[Read the manuscript (PDF)](ZTIP_Research_Manuscript_v1.0.pdf)**
+
+---
+
+## What it is
+
+Generative AI produces answers that sound authoritative whether or not they are true. ZTIP is a human-accountable review protocol that treats every material claim in an AI output as unverified until it is traced to a real source that actually supports it.
+
+It combines two disciplines:
+- **Zero-trust security:** never trust, always verify.
+- **HUMINT interrogation:** test a source's statements with control questions, repetition, and challenge before relying on them.
+
+## The five stages
+
+![ZTIP five-stage workflow](ztip_workflow.png)
+
+1. **Scope Check (Reframe Loop):** confirm the prompt has measurable criteria; reframe it if not.
+2. **Claim Decomposition & Interrogation:** isolate every material claim and cross-examine the model on each.
+3. **Source Gate:** pass/fail. The source must exist *and* directly support the claim.
+4. **Evidence Grading:** grade surviving claims; document conflicting sources as ranges.
+5. **Confidence & Sealing:** strip failed claims, rate confidence, and sign off on an auditable sealed response.
+
+## Status
+
+ZTIP is an emerging methodology. It has not yet been validated at enterprise scale; the manuscript lays out a research roadmap for pilots, inter-reviewer consistency studies, and confidence calibration.
+
+## How to cite
+
+Merrill, J. (2026). *ZTIP: Zero-Trust Interrogation Protocol — An AI assurance framework for accurate, defensible, and auditable AI decision support* (Version 1.0). GitHub. https://github.com/jmerrill869/ztip-llm-interrogation-protocol
