@@ -26,6 +26,17 @@ It combines two disciplines:
 4. **Evidence Grading:** grade surviving claims; document conflicting sources as ranges.
 5. **Confidence & Sealing:** strip failed claims, rate confidence, and sign off on an auditable sealed response.
 
+## Use ZTIP
+
+ZTIP is a review method you apply by hand to any AI output.
+
+| Resource | Formats |
+|---|---|
+| **Review Worksheet:** one per AI output; walks through all five stages | [Markdown](templates/ZTIP_Review_Worksheet.md) · [Word](templates/ZTIP_Review_Worksheet.docx) |
+| **Interrogation Prompt Kit:** ready-to-paste prompts for each stage | [Markdown](prompts/ZTIP_Interrogation_Prompt_Kit.md) · [Word](prompts/ZTIP_Interrogation_Prompt_Kit.docx) |
+
+**Quick start:** open the worksheet → run the Stage 1 and Stage 2 prompts against your AI answer → check each claim's source yourself (Stage 3) → grade, strip, and seal.
+
 ## Status
 
 ZTIP is an emerging methodology. It has not yet been validated at enterprise scale; the manuscript lays out a research roadmap for pilots, inter-reviewer consistency studies, and confidence calibration.
