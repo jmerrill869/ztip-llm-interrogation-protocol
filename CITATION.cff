@@ -7,6 +7,7 @@ authors:
     given-names: James
 version: "1.0"
 date-released: 2026-12-08
+license: CC-BY-4.0
 repository-code: "https://github.com/jmerrill869/ztip-llm-interrogation-protocol"
 keywords:
   - AI assurance

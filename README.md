@@ -33,3 +33,7 @@ ZTIP is an emerging methodology. It has not yet been validated at enterprise sca
 ## How to cite
 
 Merrill, J. (2026). *ZTIP: Zero-Trust Interrogation Protocol — An AI assurance framework for accurate, defensible, and auditable AI decision support* (Version 1.0). GitHub. https://github.com/jmerrill869/ztip-llm-interrogation-protocol
+
+## License
+
+Manuscript and figures © 2026 James Merrill, licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You may share and adapt this work with attribution.
