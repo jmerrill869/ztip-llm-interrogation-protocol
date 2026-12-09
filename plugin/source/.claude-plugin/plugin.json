@@ -1,0 +1,19 @@
+{
+  "name": "ztip",
+  "version": "1.0.0",
+  "description": "Zero-Trust Interrogation Protocol v1.0: answers questions through five stages (scope check, claim interrogation, Source Gate, evidence grading, sealed response) and keeps only claims traced to a real source that supports them.",
+  "author": {
+    "name": "James Merrill"
+  },
+  "homepage": "https://github.com/jmerrill869/ztip-llm-interrogation-protocol",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "hallucination",
+    "verification",
+    "llm",
+    "humint",
+    "zero-trust",
+    "audit"
+  ],
+  "repository": "https://github.com/jmerrill869/ztip-llm-interrogation-protocol"
+}
