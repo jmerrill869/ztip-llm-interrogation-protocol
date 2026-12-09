@@ -1,10 +1,12 @@
 # ZTIP: Zero-Trust Interrogation Protocol
 
-**An AI assurance framework for accurate, defensible, and auditable AI decision support.**
+**A method for checking AI answers before you rely on them.**
 
-Author: James Merrill · Version 1.0 · December 2026
+Author: James Merrill · Version 1.1 · December 2026
 
-📄 **[Read the manuscript (PDF)](ZTIP_Research_Manuscript_v1.0.pdf)**
+📄 **[Read the manuscript, v1.1 (PDF)](ZTIP_Research_Manuscript_v1.1.pdf)**
+
+v1.1 rewrites the paper in plainer language, adds the origin of ZTIP in Navy SERE interrogation training, labels the worked examples as composites, and adds an evaluation plan. [Version 1.0](ZTIP_Research_Manuscript_v1.0.pdf) is kept for reference.
 
 ---
 
@@ -40,11 +42,11 @@ ZTIP is a review method you can apply by hand to any AI output, or run inside Cl
 
 ## Status
 
-ZTIP is an emerging methodology. It has not yet been validated at enterprise scale; the manuscript lays out a research roadmap for pilots, inter-reviewer consistency studies, and confidence calibration.
+ZTIP is an emerging methodology. It has not yet been tested in a controlled study or validated at enterprise scale. Section 6 of the manuscript sets out the evaluation plan; results will be published here with their raw files.
 
 ## How to cite
 
-Merrill, J. (2026). *ZTIP: Zero-Trust Interrogation Protocol — An AI assurance framework for accurate, defensible, and auditable AI decision support* (Version 1.0). GitHub. https://github.com/jmerrill869/ztip-llm-interrogation-protocol
+Merrill, J. (2026). *ZTIP: Zero-Trust Interrogation Protocol — A method for checking AI answers before you rely on them* (Version 1.1). GitHub. https://github.com/jmerrill869/ztip-llm-interrogation-protocol
 
 ## License
 
