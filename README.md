@@ -28,12 +28,13 @@ It combines two disciplines:
 
 ## Use ZTIP
 
-ZTIP is a review method you apply by hand to any AI output.
+ZTIP is a review method you can apply by hand to any AI output, or run inside Claude with the plugin.
 
 | Resource | Formats |
 |---|---|
 | **Review Worksheet:** one per AI output; walks through all five stages | [Markdown](templates/ZTIP_Review_Worksheet.md) · [Word](templates/ZTIP_Review_Worksheet.docx) |
 | **Interrogation Prompt Kit:** ready-to-paste prompts for each stage | [Markdown](prompts/ZTIP_Interrogation_Prompt_Kit.md) · [Word](prompts/ZTIP_Interrogation_Prompt_Kit.docx) |
+| **Claude Plugin:** runs all five stages inside Claude and returns a sealed response with a review record | [ztip.plugin](plugin/ztip.plugin) · [How to install and use](plugin/README.md) |
 
 **Quick start:** open the worksheet → run the Stage 1 and Stage 2 prompts against your AI answer → check each claim's source yourself (Stage 3) → grade, strip, and seal.
 
