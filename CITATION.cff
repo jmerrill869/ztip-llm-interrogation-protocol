@@ -1,12 +1,12 @@
 cff-version: 1.2.0
 message: "If you use or reference ZTIP, please cite it as below."
 type: report
-title: "ZTIP: Zero-Trust Interrogation Protocol — An AI Assurance Framework for Accurate, Defensible, and Auditable AI Decision Support"
+title: "ZTIP: Zero-Trust Interrogation Protocol — A Method for Checking AI Answers Before You Rely on Them"
 authors:
   - family-names: Merrill
     given-names: James
-version: "1.0"
-date-released: 2026-12-08
+version: "1.1"
+date-released: 2026-12-09
 license: CC-BY-4.0
 repository-code: "https://github.com/jmerrill869/ztip-llm-interrogation-protocol"
 keywords:
