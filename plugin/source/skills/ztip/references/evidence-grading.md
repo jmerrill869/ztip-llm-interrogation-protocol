@@ -1,23 +1,51 @@
-# Evidence Grading (Stage 4)
+# Grade the Evidence (Stage 4)
 
-Grade only claims that passed the Source Gate in Stage 3. Claims that failed are already Unsubstantiated / Failing and are stripped.
+Grade only claims that passed the Source Gate in Stage 3. Claims that failed are already Failing and are stripped.
 
-| Grade | Meaning | Disposition |
+ZTIP v1.2 uses the two rating scales of U.S. Army FM 2-22.3, *Human Intelligence Collector Operations* (2006), Appendix B. The letter rates each outside source; the number rates the claim. Write them together as a code, such as **B2**.
+
+## Source reliability (A–F)
+
+| Code | Label | Meaning (FM 2-22.3, Table B-1) |
+|---|---|---|
+| A | Reliable | No doubt of authenticity, trustworthiness or competency; history of complete reliability |
+| B | Usually reliable | Minor doubt; history of valid information most of the time |
+| C | Fairly reliable | Doubt, but has provided valid information in the past |
+| D | Not usually reliable | Significant doubt, but has provided valid information in the past |
+| E | Unreliable | Lacking authenticity, trustworthiness and competency; history of invalid information |
+| F | Cannot be judged | No basis exists for evaluating the reliability of the source |
+
+The AI model under review is always **F**. F means no track record, not a bad one, but a claim can never rest on an F source alone.
+
+Practical guide: issuing agencies, official publishers, statutes and standards, and peer-reviewed papers are usually A or B. Reputable news and professional summaries are usually B or C. Blogs, forums and AI-generated pages are D–F and serve only as leads to a primary source.
+
+## Information credibility (1–6)
+
+| Code | Label | Meaning (FM 2-22.3, Table B-2) |
+|---|---|---|
+| 1 | Confirmed | Confirmed by other independent sources; logical; consistent with other information |
+| 2 | Probably true | Not confirmed; logical; consistent with other information |
+| 3 | Possibly true | Not confirmed; reasonably logical; agrees with some other information |
+| 4 | Doubtfully true | Not confirmed; possible but not logical; no other information |
+| 5 | Improbable | Not confirmed; not logical; contradicted by other information |
+| 6 | Cannot be judged | No basis exists for evaluating the validity of the information |
+
+## Grade and disposition
+
+| Grade | Credibility | Disposition |
 |-------|---------|-------------|
-| **Corroborated Authoritative** | Two or more independent authoritative sources directly support the claim and agree. | Retain |
-| **Single-Source Authoritative** | One authoritative source directly supports the claim; no credible source contradicts it. | Retain (note single source) |
-| **Conflicting Evidence** | Credible authoritative sources disagree on the value or finding. | Range |
-| **Unsubstantiated / Failing** | No source exists, or the source does not directly say what the claim says. | Strip |
+| **Corroborated** | 1 | Retain |
+| **Single source** | 2 or 3 | Retain (note single source) |
+| **Conflicting** | each source coded | Range |
+| **Failing** | 4–6, or failed the Source Gate | Strip |
 
-## What counts as authoritative
-
-Prefer primary sources: the issuing agency or body, the official publisher, the statute or regulation text, the standard itself, the peer-reviewed paper (with DOI), or official program data. Secondary summaries, blogs, and AI-generated pages are leads for finding the primary source, not sources in their own right.
+A 6 means a claim cannot be judged, not that it is false. ZTIP still strips it, because a decision cannot rest on it.
 
 ## Conflicting evidence
 
 When sources disagree:
 
-1. Record each value with its citation (Source A, Source B).
+1. Record each value with its citation and code (Source A, Source B).
 2. Explain the most likely methodological reason: definitions, timeframe, population, or method.
 3. Verify that explanation against the sources before recording it.
 4. Present the range in the sealed response. Do not choose a single value.
@@ -28,3 +56,4 @@ When sources disagree:
 - **Numbers**: pass only if the source states that number, or the inputs to a calculation shown in the answer.
 - **User-supplied documents**: count as a source for what the document says, cited by title and page or section. They do not prove the document itself is correct.
 - **"Obvious" facts**: still gate them. Obvious-feeling facts are where conflation errors (similar names, dates, versions) hide.
+- **Quotes**: a quotation must match the source's wording. Wording taken from a secondary article and attributed to the primary source fails the gate.

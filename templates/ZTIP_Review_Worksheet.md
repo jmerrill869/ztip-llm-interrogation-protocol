@@ -1,6 +1,6 @@
 # ZTIP Review Worksheet
 
-*Zero-Trust Interrogation Protocol v1.0. Complete one worksheet per AI output under review.*
+*Zero-Trust Interrogation Protocol v1.2. Complete one worksheet per AI output under review.*
 
 ---
 
@@ -19,15 +19,17 @@
 
 ---
 
-## Stage 2: Claim Decomposition & Interrogation
+## Stage 2: Break Down & Interrogate
 
 List every **material claim**: facts, figures, citations, causal links, policy interpretations. Skip connective prose.
 
-Interrogation codes: **P** = provenance demand · **R** = repetition · **C** = control question · **X** = challenge · **I** = independent session/model
+Interrogation codes: **P** = provenance demand · **R** = repeat question · **C** = control question · **A** = agreement test · **I** = independent session/model
+
+**Evidence last:** record each claim and its stated source before you show the model any document.
 
 | Claim ID | Material Claim (verbatim) | Cited Source | Techniques Used | Interrogation Result | Flag? |
 |---|---|---|---|---|---|
-| C-01 | | | P / R / C / X / I | Stable / Shifted / Abandoned | ☐ |
+| C-01 | | | P / R / C / A / I | Stable / Shifted / Abandoned | ☐ |
 | C-02 | | | | | ☐ |
 | C-03 | | | | | ☐ |
 | C-04 | | | | | ☐ |
@@ -39,9 +41,9 @@ Interrogation codes: **P** = provenance demand · **R** = repetition · **C** = 
 
 ---
 
-## Stages 3 & 4: Source Gate & Evidence Grading
+## Stages 3 & 4: Source Gate & Grade the Evidence
 
-| Claim ID | Source Checked (title, page/section, link) | 1. Exists? | 2. Substantiates? | Gate | Evidence Grade | Disposition |
+| Claim ID | Source Checked (title, page/section, link) | 1. Exists? | 2. Substantiates? | Gate | Code (A–F + 1–6) | Disposition |
 |---|---|---|---|---|---|---|
 | C-01 | | ☐ Y ☐ N | ☐ Y ☐ N | Pass / Fail | | Retain / Range / Strip |
 | C-02 | | ☐ Y ☐ N | ☐ Y ☐ N | Pass / Fail | | Retain / Range / Strip |
@@ -49,7 +51,9 @@ Interrogation codes: **P** = provenance demand · **R** = repetition · **C** = 
 | C-04 | | ☐ Y ☐ N | ☐ Y ☐ N | Pass / Fail | | Retain / Range / Strip |
 | C-05 | | ☐ Y ☐ N | ☐ Y ☐ N | Pass / Fail | | Retain / Range / Strip |
 
-**Evidence grades:** Corroborated Authoritative · Single-Source Authoritative · Conflicting Evidence · Unsubstantiated / Failing
+**Codes (FM 2-22.3, Appendix B):** source reliability A Reliable · B Usually reliable · C Fairly reliable · D Not usually reliable · E Unreliable · F Cannot be judged. Information credibility 1 Confirmed · 2 Probably true · 3 Possibly true · 4 Doubtfully true · 5 Improbable · 6 Cannot be judged. The AI model is always F.
+
+**Grades:** Corroborated (1) → Retain · Single source (2–3) → Retain · Conflicting (each source coded) → Range · Failing (4–6 or failed gate) → Strip
 
 **Rule:** both checks must be Yes to pass. A real source that doesn't contain the claim **fails**.
 
@@ -67,12 +71,26 @@ Interrogation codes: **P** = provenance demand · **R** = repetition · **C** = 
 |---|---|
 | Stripped claims | Claim IDs and one-line reason each |
 | Confidence | ☐ Low ☐ Moderate ☐ High |
-| Confidence rationale | Evidence grades, scope clarity, unresolved conflicts |
+| Confidence rationale | Codes, scope clarity, unresolved conflicts, control-question score |
 | Sealed Response | Final verified text cleared for use |
 
 **Reviewer attestation:** I confirm that every material claim retained in the sealed response has been traced to an authoritative source that directly supports it, and that unsubstantiated claims have been removed.
 
 Signature: ______________________ Date: ____________
+
+---
+
+## Stage 6: Evaluate (outcome log)
+
+Complete after the decision has been made.
+
+| Field | Entry |
+|---|---|
+| Outcome | ☐ Held ☐ Partly held ☐ Failed |
+| Retained claims proved wrong | Claim IDs and what was found |
+| Stripped claims later proved true | Claim IDs and source |
+| Source rating changes | Source, old letter → new letter |
+| Reviewed by / Date | |
 
 ---
 
