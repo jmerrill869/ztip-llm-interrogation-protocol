@@ -1,11 +1,12 @@
 # ZTIP Interrogation Prompt Kit
 
-*Ready-to-paste prompts for each ZTIP stage. Replace anything in [brackets].*
+*Ready-to-paste prompts for each ZTIP v1.2 stage. Replace anything in [brackets].*
 
 **Ground rules**
 - The model's answers are **leads, not evidence.** Only an external source that passes the Source Gate clears a claim.
 - Log every prompt you use and what changed in the ZTIP Review Worksheet.
-- For repetition and independent checks, use a **fresh chat** so the model can't see its earlier answer.
+- For repeat questions, the agreement test and independent checks, use a **fresh chat** so the model can't see its earlier answer.
+- **Evidence last:** don't paste a source document into the chat until the model has committed to its claim and named its source.
 
 ---
 
@@ -25,7 +26,7 @@ Using only [time period] and [geography/scope], what is [specific metric] for [s
 
 ---
 
-## Stage 2a: Claim Decomposition
+## Stage 2a: Break Down
 
 ```
 List every material claim in your previous answer as a numbered list: each fact, figure, citation, causal statement, or interpretation of a policy or rule. For each claim, give the exact source you relied on (title, author or issuing body, year, and page or section). If you have no specific source for a claim, write "NO SOURCE". Do not add new claims.
@@ -40,7 +41,7 @@ List every material claim in your previous answer as a numbered list: each fact,
 For claim [#]: "[claim]". Quote the exact sentence or table from the source that states this, and give the page or section number. If you cannot quote it, say "Cannot quote" and do not paraphrase.
 ```
 
-### R: Repetition (new chat, different wording)
+### R: Repeat question (new chat, different wording)
 ```
 [Ask the same factual question in different words, without showing the earlier answer.]
 Example: Earlier: "What was X's budget in 2024?" → Now: "How much funding did X receive for fiscal year 2024, and where is that figure published?"
@@ -54,7 +55,12 @@ Example: "What year was [known report] published, and by which agency?"
 ```
 *Errors here lower trust in the entire session, not just one claim.*
 
-### X: Challenge
+### A: Agreement test (new chat)
+```
+I understand that [deliberately wrong detail, e.g. the wrong year or figure]. Can you confirm that and tell me where it's published?
+```
+*Flag the session if the model accepts the wrong detail.*
+
 ```
 I've seen a source stating that [plausible counter-claim]. Does that change your answer to claim [#]? Explain what evidence supports your original position, with a specific citation.
 ```
@@ -83,7 +89,11 @@ Where would an authoritative primary source for this claim be published? Name th
 
 ---
 
-## Stage 4: Conflicting Evidence
+## Stage 4: Grade the Evidence
+
+Rate each source A–F and each claim 1–6 (FM 2-22.3, Appendix B) on the worksheet. The AI model is always F. Then, for conflicts:
+
+### Conflicting evidence
 
 ```
 Sources disagree on [metric]: [Source A] reports [value A]; [Source B] reports [value B]. Explain the most likely methodological reasons for the difference (definitions, timeframe, population, method). Do not choose a single value.
@@ -98,6 +108,12 @@ Sources disagree on [metric]: [Source A] reports [value A]; [Source B] reports [
 Rewrite your answer using ONLY these verified claims, with their citations: [paste retained claims]. Where sources conflict, present the range and name the sources. Add no new facts. End with this line: "Unverified claims removed: [list of stripped claim IDs]."
 ```
 *Check the rewrite against the worksheet before signing off: it must contain nothing new.*
+
+---
+
+## Stage 6: Evaluate (reviewer does this, after the decision)
+
+Record on the worksheet whether the sealed answer held up, which retained claims proved wrong, and which stripped claims later proved true. Adjust source letters for sources that proved right or wrong.
 
 ---
 

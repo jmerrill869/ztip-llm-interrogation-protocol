@@ -1,7 +1,7 @@
 {
   "name": "ztip",
-  "version": "1.0.0",
-  "description": "Zero-Trust Interrogation Protocol v1.0: answers questions through five stages (scope check, claim interrogation, Source Gate, evidence grading, sealed response) and keeps only claims traced to a real source that supports them.",
+  "version": "1.2.0",
+  "description": "Zero-Trust Interrogation Protocol v1.2: answers questions through six stages (scope check, interrogation, Source Gate, A-F/1-6 evidence grading, sealed response, evaluate) and keeps only claims traced to a real source that supports them.",
   "author": {
     "name": "James Merrill"
   },
