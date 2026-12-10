@@ -4,6 +4,8 @@
 
 Author: James Merrill · Version 1.1 · December 2026
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25026656.svg)](https://doi.org/10.5281/zenodo.25026656)
+
 📄 **[Read the manuscript, v1.1 (PDF)](ZTIP_Research_Manuscript_v1.1.pdf)**
 
 v1.1 rewrites the paper in plainer language, adds the origin of ZTIP in Navy SERE interrogation training, labels the worked examples as composites, and adds an evaluation plan. [Version 1.0](ZTIP_Research_Manuscript_v1.0.pdf) is kept for reference.
@@ -46,7 +48,9 @@ ZTIP is an emerging methodology. It has not yet been tested in a controlled stud
 
 ## How to cite
 
-Merrill, J. (2026). *ZTIP: Zero-Trust Interrogation Protocol — A method for checking AI answers before you rely on them* (Version 1.1). GitHub. https://github.com/jmerrill869/ztip-llm-interrogation-protocol
+Merrill, J. (2026). *ZTIP: Zero-Trust Interrogation Protocol — A method for checking AI answers before you rely on them* (Version 1.1) [Preprint]. Zenodo. https://doi.org/10.5281/zenodo.25026657
+
+To cite all versions, use the concept DOI [10.5281/zenodo.25026656](https://doi.org/10.5281/zenodo.25026656), which always points to the latest version.
 
 ## License
 
