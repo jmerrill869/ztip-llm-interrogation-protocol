@@ -54,7 +54,7 @@ Confidence: **moderate.** The figures are confirmed against the data files, and 
 
 Release notes for v1.2.1 still say "54 questions" and "about twice as long." Edit the release on GitHub to match this record.
 
-Reviewer: ______________________________   Date: ______________
+Reviewer: James Merrill   Date: 2026-12-11
 
 ## Stage 6: Evaluate
 
