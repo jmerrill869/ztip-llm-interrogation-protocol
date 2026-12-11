@@ -34,8 +34,7 @@ Claims carried over unchanged from v1.1 were checked against their sources in th
 
 Two claims failed the Source Gate and were corrected before release (rows 4 and 11). No claim was kept on the model's word. Confidence: high for the cited facts; the method itself remains untested (Section 6).
 
-Reviewer: ______________________________   Date: ______________
-
+Reviewer: James Merrill   Date: 2026-12-11
 ## Stage 6: Evaluate
 
 To be completed after publication: record any reader-reported errors here.
