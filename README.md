@@ -45,7 +45,9 @@ ZTIP is a review method you can apply by hand to any AI output, or run inside Cl
 
 ## Status
 
-ZTIP is an emerging methodology. It has not yet been tested in a controlled study or validated at enterprise scale. Section 6 of the manuscript sets out the evaluation plan; results will be published here with their raw files.
+ZTIP is an emerging methodology. It has not yet been validated at enterprise scale. Section 6 of the manuscript sets out the evaluation plan.
+
+**Pilot test (December 2026):** a blind A/B pilot of ZTIP v1.0 against plain Claude across 54 questions found 1 false claim under ZTIP against 10 without it. On the hard question set, ZTIP made 0 false claims against 2.9 per 10 answers for plain Claude without web search. Read the [pilot results](evaluation/pilot-2026-12/RESULTS.md); the test scripts, questions and graded raw files are in the same folder.
 
 ## How to cite
 

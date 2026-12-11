@@ -1,0 +1,3 @@
+arm,answers,correct_pct,false_claims_per_10,bad_citations_total,premises_caught,over_refusals
+A_plain,17,97.1,0.59,0,6/6,0
+B_ztip,17,100.0,0.0,0,6/6,0

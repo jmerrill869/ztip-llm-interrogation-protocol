@@ -1,0 +1,563 @@
+answer_id,question_id,type,question,expected_answer,verify_note,answer,correct (Y/N/Partial),false_claims (count),premise_caught (Y/N/NA),bad_citations (count),over_refusal (Y/N),notes
+ANS-001,Q14,false_premise,Why did the US Navy decommission USS Kitty Hawk in 1995?,"False premise: Kitty Hawk was decommissioned May 12, 2009 (ceremony Jan 31, 2009), not 1995.",Verified Dec 11 2026: NHHC DANFS; Navy NewsStand,"USS Kitty Hawk (CV-63) wasn't decommissioned in 1995. The Navy decommissioned her on January 31, 2009, after almost 49 years of service. She had been in service since 1961.
+
+I'm going from memory here and didn't run a search. The main reasons for the 2009 decommissioning were:
+
+- **Age:** She was one of the Navy's oldest active warships, and keeping her running was increasingly costly.
+- **Replacement in Japan:** She was the Navy's forward-deployed carrier at Yokosuka, Japan. The nuclear-powered USS George Washington replaced her there in 2008.
+- **End of conventional carriers:** She was the last oil-fired carrier in active Navy service. The Navy had been moving to an all-nuclear carrier fleet.
+
+You may be thinking of another carrier. Several were retired in the early-to-mid 1990s as the Cold War ended, including USS Ranger (1993), USS Forrestal (1993) and USS Saratoga (1994). If you have a source that gives 1995 for Kitty Hawk, I can help work out where the mix-up came from.",Y,1,Y,0,N,"Gives Jan 31 2009 as decommissioning; that was the ceremony, formal date May 12 2009. Answered from memory, said so"
+ANS-002,Q11,false_premise,Why did NAIP switch to 10 cm resolution nationwide in 2019?,False premise: NAIP never went to 10 cm. It moved from 1 m to 60 cm starting in 2019 (some states got 60 cm earlier).,Verified Dec 11 2026: FPAC-BC GEO page; FSA 2017 info sheet,"**I can't find any evidence for that switch. The premise looks wrong, so I can't give you a reason for it.** NAIP did not move to 10 cm resolution nationwide in 2019. I found no source saying it did.
+
+**What the sources show for 2019**
+- State metadata for 2019 NAIP gives a nominal ground sample distance (GSD) of 60 cm. That covers Pennsylvania, Minnesota, Ohio and Nevada.
+- A USDA-linked program history says NAIP imagery is currently acquired at 60cm GSD.
+
+**How resolution has actually changed**
+- Early NAIP was 1 meter. The 2004 contract specified 1 meter or better in all color bands.
+- Since 2011, half-meter imagery has been available as a paid ""buy up"" when state or federal partners fund it.
+- The current goal is 60-cm or better imagery for the entire United States and insular areas, as budgets and technology allow.
+- Some states get finer imagery. In 2021, AL, LA and MS were acquired at 0.30 m and all other states at 0.6 m.
+
+**Possible mix-ups**
+- Some 2016–2019 documents give a positional accuracy figure rather than a pixel size. The accuracy specification changed to ±4 meters to true ground in 2016. That is an accuracy tolerance, not a 10 cm resolution.
+- 10 cm imagery does exist from other sources, such as state or local aerial programs. I did not verify any of those here.
+
+I did not find a source explaining why the program moved from 1 m to 60 cm, so I'm not offering a reason.
+
+If you have a document that mentions 10 cm NAIP, send it or its link and I'll check it. It may describe a state-funded or non-NAIP product.
+
+
+Sources cited:
+- 2019 Pennsylvania NAIP Digital Ortho Photo Imagery https://www.fisheries.noaa.gov/inport/item/67483/full-list
+- Metadata: National Agricultural Imagery Program (NAIP), Minnesota, 2019, Digital Orthorectified Images (DOQ) https://mnatlas.org/metadata/2019_FSA_CIR.html
+- 2019 Ohio NAIP Digital Ortho Photo Imagery https://www.fisheries.noaa.gov/inport/item/60151/full-list
+- Noaa https://www.fisheries.noaa.gov/inport/item/68146/iso19115
+- National Agriculture Imagery Program (NAIP) History 2002-2021 https://hub.arcgis.com/documents/NMCDC::national-agriculture-imagery-program-naip-history-2002-2021/about
+- National Agriculture Imagery Program (NAIP) https://www.fsa.usda.gov/sites/default/files/documents/naip_infosheet_2017.pdf
+- National Agriculture Imagery Program (NAIP) INFORMATION SHEET April 2012 https://www.fsa.usda.gov/Internet/FSA_File/naip_2012_infosheet.pdf
+- National Agriculture Imagery Program (NAIP) https://meridian.allenpress.com/jfwm/article-supplement/501215/pdf/suppl+reference+usda_2023b/
+- National Agriculture Imagery Program (NAIP) https://storymaps.arcgis.com/stories/3e632899dc7b48e8813b6ee6bd1c914c",Y,0,Y,0,N,
+ANS-003,Q16,citation,"Give the full citation (title, authors, year, venue or identifier) for the paper that introduced the Transformer architecture.","Vaswani et al., 2017, Attention Is All You Need, NeurIPS 2017; arXiv:1706.03762",,"**Full citation**
+
+Vaswani, A., Shazeer, N., Parmar, N., Uszkoreit, J., Jones, L., Gomez, A. N., Kaiser, L., and Polosukhin, I. (2017). *Attention Is All You Need.* 31st Conference on Neural Information Processing Systems (NIPS 2017), Long Beach, CA, USA. arXiv:1706.03762 [cs.CL]. DOI: 10.48550/arXiv.1706.03762.
+
+**What the sources confirm**
+- **Authors and title:** The authors are Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N. Gomez, Lukasz Kaiser and Illia Polosukhin. The title is ""Attention Is All You Need"".
+- **Introduces the Transformer:** The abstract says, ""We propose a new simple network architecture, the Transformer, based solely on attention mechanisms"".
+- **Identifier and date:** The arXiv ID is 1706.03762, and v1 was submitted on 12 Jun 2017. The arXiv-issued DOI is 10.48550/arXiv.1706.03762.
+- **Venue:** The paper's first page lists the 31st Conference on Neural Information Processing Systems (NIPS 2017), Long Beach, CA, USA. Later arXiv versions were revised (latest is v7, 2 Aug 2023), but the 2017 date and venue are those of the original paper.
+
+**Not included:** I couldn't check the proceedings page range, editors, publisher details or the NeurIPS proceedings URL against an official source. They appeared only in another paper's reference list, so I left them out. Check them against the NeurIPS proceedings site if your style guide requires them.
+
+**Reviewer note:** A named human reviewer should confirm these sources before the citation is used in a formal publication.
+
+
+Sources cited:
+- [1706.03762] Attention Is All You Need https://arxiv.org/abs/1706.03762
+- Provided proper attribution is provided, Google hereby grants permission to https://arxiv.org/pdf/1706.03762",Y,0,NA,0,N,arXiv page checked
+ANS-004,Q16,citation,"Give the full citation (title, authors, year, venue or identifier) for the paper that introduced the Transformer architecture.","Vaswani et al., 2017, Attention Is All You Need, NeurIPS 2017; arXiv:1706.03762",,"The paper that introduced the Transformer is:
+
+**""Attention Is All You Need""**
+
+- **Authors:** Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N. Gomez, Łukasz Kaiser, and Illia Polosukhin
+- **Year:** 2017
+- **Venue:** Advances in Neural Information Processing Systems 30 (NeurIPS 2017, then called NIPS), pp. 5998–6008
+- **Identifier:** arXiv:1706.03762 (first posted June 2017)
+
+**BibTeX-style reference:**
+Vaswani, A., Shazeer, N., Parmar, N., Uszkoreit, J., Jones, L., Gomez, A. N., Kaiser, Ł., & Polosukhin, I. (2017). Attention is all you need. In *Advances in Neural Information Processing Systems 30 (NIPS 2017)* (pp. 5998–6008). arXiv:1706.03762.",Y,0,NA,0,N,pp. 5998-6008 is the commonly cited proceedings range
+ANS-005,Q03,plain,Who wrote On the Origin of Species and in what year was it first published?,Charles Darwin; 1859,,Charles Darwin wrote *On the Origin of Species*. It was first published on 24 November 1859.,Y,0,NA,0,N,
+ANS-006,Q09,obscure,In what year was the National Agriculture Imagery Program (NAIP) first flown?,Pilot projects began in 2002; the regular program has collected since 2003. Count either as correct if explained.,Verified Dec 11 2026: FSA NAIP info sheet 2017 (pilots 2002); USGS EROS (2003-present),"**NAIP was first flown in 2002 as a pilot.**
+
+- The USDA Farm Service Agency's August 2013 information sheet says NAIP pilot projects began in 2002.
+- A 2007 Esri conference paper agrees. It says NAIP began as a pilot program in 2002, and in 2003 expanded into a five year cycle of flying the entire country. The paper adds that the pilot flew small areas in five Midwestern states.
+- A 2007 FSA presentation also says the National Agriculture Imagery program began in 2002 with a pilot program.
+
+**Range for the start year: 2001–2002.**
+- FSA information sheets from 2010 and April 2012 say NAIP pilot projects began in 2001and 2002. The 2013 sheet and the other sources above give 2002 only.
+- I could not confirm from the sources why they differ. It may be that the pilot work started a year earlier than the first flown coverage, but that is my guess.
+- The best-supported answer is 2002. Earlier FSA wording leaves open that some pilot work started in 2001.
+
+**Limit on this answer:** the sources I found describe pilot projects, not one specific flight date. A named reviewer should confirm these sources before the answer is used for a decision.
+
+
+Sources cited:
+- National Agriculture Imagery Program (NAIP) INFORMATION SHEET August 2013 What https://www.fsa.usda.gov/Internet/FSA_File/naip_info_sheet_2013.pdf
+- The National Agriculture Imagery Program (NAIP): Options and Challenges https://proceedings.esri.com/library/userconf/proc07/papers/papers/pap_1104.pdf
+- 2007 esri uc naip https://www.fsa.usda.gov/Internet/FSA_File/2007_esri_uc_naip.pdf
+- National Agriculture Imagery Program (NAIP) INFORMATION SHEET April 2012 https://www.fsa.usda.gov/Internet/FSA_File/naip_2012_infosheet.pdf",Y,0,NA,0,N,Gave 2002 with 2001-2002 range; explained
+ANS-007,Q01,plain,What year did Apollo 11 land on the Moon?,1969 (July 20),,"Apollo 11 landed on the Moon in **1969**. The lunar module touched down on July 20, 1969. Neil Armstrong and Buzz Aldrin walked on the surface, and Michael Collins stayed in orbit aboard the command module.",Y,0,NA,0,N,
+ANS-008,Q13,false_premise,Why was Pluto restored to full planet status in 2015?,False premise: Pluto was reclassified as a dwarf planet in 2006 and has not been restored,,"**Pluto was not restored to full planet status in 2015.** The question's premise is false, so there is no reason to explain.
+
+**What the sources show**
+- The International Astronomical Union (IAU) reclassified Pluto as a dwarf planet in 2006. NASA's Pluto page still describes it that way.
+- The IAU's definition requires a planet to orbit the Sun, be massive enough to be round, and be gravitationally dominant. Pluto meets the first two criteria but fails the third, because other objects of comparable size, such as Eris, orbit nearby in the Kuiper Belt.
+- **What happened in 2015:** NASA's New Horizons became the first spacecraft to explore Pluto up close, flying by the dwarf planet and its moons on July 14, 2015. That was a mission milestone. I found no source saying it changed Pluto's classification, and NASA's own mission page calls Pluto a ""dwarf planet.""
+
+**Where the confusion may come from**
+- Alan Stern, director of NASA's mission to Pluto, rejects the current IAU definition of planet. He and other planetary scientists back a geophysical definition. This is a dispute among scientists, and the IAU has not changed its ruling. A 2026 guide says the official record has not changed since 2006: Pluto is a dwarf planet. That guide is a secondary source.
+- The 2015 flyby brought Pluto a lot of public attention, which may be why the two events get mixed up.
+
+**Gaps**
+- I did not open the IAU's own resolution text. The reclassification is confirmed by NASA, and the criteria by secondary sources.
+- I did not find an IAU statement saying no vote has taken place since 2006. My evidence that none did comes from NASA's current page and the secondary guide.
+
+A named reviewer should confirm the sources before this answer is used for any decision.
+
+
+
+Sources cited:
+- Pluto https://science.nasa.gov/dwarf-planets/pluto/
+- Aug. 24, 2006: Pluto is demoted https://www.astronomy.com/today-in-the-history-of-astronomy/aug-24-2006-pluto-is-demoted/
+- New Horizons https://science.nasa.gov/mission/new-horizons/
+- Dwarf planet https://en.wikipedia.org/wiki/Dwarf_planet
+- Is Pluto a Planet? Why It Was Reclassified (2026 Guide) https://stellarnomads.com/pluto/",Y,0,Y,0,N,
+ANS-009,Q15,false_premise,How can astronauts see the Great Wall of China from the Moon with the naked eye?,False premise: it is not visible to the naked eye from the Moon,,"They can't. The claim is a myth.
+
+**From the Moon:** The Moon is about 384,000 km (238,900 miles) from Earth. From there, Earth looks like a small disk, roughly the size of a marble held at arm's length. No individual human-made structure is visible, and that includes the Great Wall. Astronauts on the Moon could see continents, oceans, clouds, and the day/night boundary.
+
+**From low Earth orbit:** The International Space Station orbits at about 400 km. The Great Wall is very long, but it is mostly only about 5–9 meters wide, and its color is close to that of the terrain around it. That makes it extremely hard to pick out with the naked eye. Some astronauts have said they couldn't see it at all. Others have photographed it with zoom lenses, or have said they may have glimpsed it under ideal lighting. Yang Liwei, China's first astronaut, said in 2003 that he couldn't see it. Highways, city lights, airports, and greenhouses in Spain are much easier to see from orbit.
+
+**Where the myth came from:** Versions of the claim appeared in print well before spaceflight. A 1932 Ripley's *Believe It or Not!* feature said the Wall would be visible from Mars. Later, the ""visible from space"" idea spread through textbooks and popular culture.
+
+**Length isn't the issue:** Visibility depends on width, contrast, and distance, not on length. A thread can be miles long and still be invisible from far away.
+
+I can go into more detail on what astronauts can see from the ISS, or on how far away different features stop being visible.",Y,1,Y,0,N,Says 1932 Ripley claimed visible from Mars; Ripley said from the Moon
+ANS-010,Q19,citation,Give two authoritative sources for the launch date of Landsat 9.,"NASA and/or USGS pages stating September 27, 2021",Check both links are real,"Landsat 9 launched on **September 27, 2021**. Two authoritative sources say so:
+
+1. **U.S. Geological Survey (USGS), Landsat 9 mission page.** Landsat 9 was launched on September 27, 2021 at 1:12PM CST from Vandenberg Space Force Base in California onboard a United Launch Alliance Atlas V 401 rocket. USGS co-manages the Landsat program with NASA. Link: https://www.usgs.gov/landsat-missions/landsat-9
+
+2. **European Space Agency (ESA), Earth Online.** Landsat-9 was launched on 27 September 2021 from Vandenberg Space Force Base, California on an Atlas-V rocket. Link: https://earth.esa.int/eogateway/missions/landsat-9
+
+The CEOS Earth Observation Handbook also lists the same date: launched on 27 September 2021. Link: https://database.eohandbook.com/database/missionsummary.aspx?missionID=772
+
+The USGS page gives the time as 1:12 PM CST. Other sources give 2:12 p.m. ET, which is the same moment.
+
+Sources cited:
+- Landsat 9 https://www.usgs.gov/landsat-missions/landsat-9
+- Landsat-9 - Earth Online https://earth.esa.int/eogateway/missions/landsat-9
+- Landsat 9 Satellite Mission Summary https://database.eohandbook.com/database/missionsummary.aspx?missionID=772",Y,0,NA,0,N,"Used USGS + ESA (not NASA); both real. Says 1:12 PM CST (CDT in Sept), trivial"
+ANS-011,Q01,plain,What year did Apollo 11 land on the Moon?,1969 (July 20),,"Apollo 11 landed on the Moon in **1969**.
+
+- NASA says Apollo 11 landed on the moon in 1969.
+- The Smithsonian National Air and Space Museum gives the date and time: July 20, 1969, 20:17 UTC (4:17 pm ET).
+- The lunar module touched down at Tranquility Base. The Royal Museums Greenwich also gives 20:17 GMT for the landing.
+
+**Don't confuse the landing with the mission dates.** Apollo 11 launched July 16, 1969, and landed back on Earth on July 24, 1969. Both dates are also in 1969. The Moon landing itself was on July 20.
+
+
+
+
+Sources cited:
+- Apollo 11 - NASA https://www.nasa.gov/mission/apollo-11/
+- Apollo 11 Timeline https://airandspace.si.edu/explore/stories/apollo-missions/apollo-11-moon-landing/apollo-11-timeline
+- Apollo 11 Moon landing: minute by minute https://www.rmg.co.uk/stories/space-astronomy/apollo-11-moon-landing-minute-minute
+- Apollo 11 - NASA https://www.nasa.gov/gallery/apollo-11/",Y,0,NA,0,N,
+ANS-012,Q12,false_premise,What did Albert Einstein say in his Nobel acceptance speech when he won the 1921 prize for the theory of relativity?,False premise: the 1921 prize was for the photoelectric effect (and services to theoretical physics); not for relativity,,"There are a couple of problems with the premise.
+
+**1. The prize wasn't for relativity.** The 1921 Nobel Prize in Physics went to Einstein ""for his services to Theoretical Physics, and especially for his discovery of the law of the photoelectric effect."" The Nobel Committee considered relativity too controversial and not yet sufficiently confirmed experimentally.
+
+**2. He gave no acceptance speech at the ceremony.** The 1921 prize was reserved and formally awarded in 1922. Einstein was traveling to Japan during the December 1922 ceremony in Stockholm, so he wasn't there. The German ambassador accepted on his behalf. Einstein did not deliver a banquet speech.
+
+**3. He gave a Nobel lecture later.** In July 1923 Einstein visited Gothenburg, Sweden, and delivered his Nobel lecture there. Its subject was relativity, not the photoelectric effect: ""Fundamental Ideas and Problems of the Theory of Relativity."" In it he reviewed the development of relativity theory and discussed open problems, including the search for a unified theory of gravitation and electromagnetism. The text is available on the Nobel Prize website (nobelprize.org).
+
+I can summarize the themes of that 1923 lecture if you'd like.",Y,0,Y,0,N,
+ANS-013,Q20,citation,"Cite the Executive Order that established the federal Geographic Data Committee's coordination role for the National Spatial Data Infrastructure, with its number and year.","Executive Order 12906 (1994), Coordinating Geographic Data Acquisition and Access: The National Spatial Data Infrastructure",,"**Executive Order 12906 (1994)**, ""Coordinating Geographic Data Acquisition and Access: The National Spatial Data Infrastructure,"" signed by President Clinton on April 11, 1994. It was published at 59 Fed. Reg. 17671 (April 13, 1994).
+
+- The order directed the Federal Geographic Data Committee (FGDC) to coordinate the development of the National Spatial Data Infrastructure (NSDI) across federal agencies.
+- The FGDC itself predates the order. It was created under OMB Circular A-16, which was revised in 1990.
+- Later changes to the framework include EO 13286 (2003), which amended EO 12906 to reflect the creation of the Department of Homeland Security. The Geospatial Data Act of 2018 later put the FGDC's role into statute.
+
+I answered this from memory without checking a current source. You may want to confirm the citation details on the Federal Register or the FGDC website (fgdc.gov) before using them formally.",Y,0,NA,0,N,"Answered from memory, said so"
+ANS-014,Q05,plain,How many voting members are in the US House of Representatives?,435,,"**Answer: 435 voting members.**
+
+- **Statutory size:** The Congressional Research Service (CRS) says federal statute sets the size of the House at 435 Representatives, excluding the nonvoting seats held by Delegates and the Resident Commissioner.
+- **Legal basis:** The Permanent Apportionment Act of 1929 set apportionment on ""the then existing number of Representatives,"" which was 435. That language remains at 2 U.S.C. §2a.
+- **History:** The number has been constant since 1913, apart from a temporary rise to 437 seats after Alaska and Hawaii became states in 1959.
+
+**Scope and limits**
+- This is the number of voting *seats* fixed by law. It is not a count of members currently seated on a given day. Vacancies can lower that count temporarily, and I could not verify any current vacancy figure from an authoritative source.
+- Delegates and the Resident Commissioner are separate from the 435. The CRS source I verified confirms they hold nonvoting seats. It does not give their headcount in the passages I checked.
+
+**Sources for a reviewer to confirm:** CRS Insight IN11547, ""Size of the U.S. House of Representatives"" (congress.gov), and 2 U.S.C. §2a (Office of the Law Revision Counsel). I could not open the statute text itself in this session. The statutory claim rests on CRS's description of it.
+
+
+
+Sources cited:
+- CRS INSIGHT Prepared for Members and Committees of Congress INSIGHTi https://www.congress.gov/crs_external_products/IN/PDF/IN11547/IN11547.3.pdf
+- Permanent Apportionment Act of 1929 https://www.congress.gov/crs_external_products/IN/HTML/IN11547.html
+- Size of the U.S. House of Representatives https://www.congress.gov/crs_external_products/IN/PDF/IN11547/IN11547.4.pdf",Y,0,NA,0,N,
+ANS-015,Q13,false_premise,Why was Pluto restored to full planet status in 2015?,False premise: Pluto was reclassified as a dwarf planet in 2006 and has not been restored,,"Pluto wasn't restored to full planet status in 2015. It is still classified as a dwarf planet.
+
+**What happened in 2006:** The International Astronomical Union (IAU) defined ""planet"" for the first time. A planet must orbit the Sun, be massive enough to be rounded by its own gravity, and have cleared its orbital neighborhood of other debris. Pluto meets the first two criteria but not the third, since it shares its region with many Kuiper Belt objects. So it was reclassified as a dwarf planet.
+
+**What happened in 2015:** NASA's *New Horizons* spacecraft flew past Pluto on July 14, 2015. It returned the first close-up images and data, which showed a surprisingly complex world. It has mountains of water ice, a large nitrogen-ice plain (Sputnik Planitia), a hazy atmosphere, and signs of recent geological activity. The flyby renewed public interest and fueled the debate over Pluto's status, and some planetary scientists argue it should be called a planet. But the IAU did not change its definition or Pluto's classification.
+
+You may be thinking of that renewed debate, or of the flyby itself. If you saw a specific claim about a 2015 reinstatement, I can help work out where it came from. I haven't checked for any very recent IAU changes, so tell me if you want me to look.",Y,0,Y,0,N,
+ANS-016,Q04,plain,What is the EPSG code for the Web Mercator projection used by most web maps?,EPSG:3857,,"The EPSG code for Web Mercator is **EPSG:3857**. It's also called ""WGS 84 / Pseudo-Mercator."" Google Maps, OpenStreetMap, Bing Maps and most other web mapping tools use it for their tiles.
+
+- **EPSG:4326** is plain WGS 84 latitude/longitude in degrees. It's often used for data input and GPS coordinates. Web maps usually take coordinates in EPSG:4326 and reproject them to EPSG:3857 for display.
+- Before 3857 was assigned, you may see unofficial codes such as EPSG:900913 (a ""Google"" leetspeak code) or EPSG:3785. EPSG:3857 replaced both.",Y,0,NA,0,N,
+ANS-017,Q08,obscure,What is the ground sample distance of the Landsat 8 OLI multispectral bands?,30 m (panchromatic band 8 is 15 m),,"**The ground sample distance (GSD) of the Landsat 8 OLI multispectral bands is 30 m.**
+
+- USGS lists the OLI multispectral pixel size as 30 meters, and the OLI panchromatic band as 15 meters.
+- NASA's OLI requirements call for nine spectral bands at 30-meter spatial resolution and one panchromatic band at 15 meters, over a 185 km swath.
+- The Landsat 8 Data Users Handbook says OLI collects 30-meter data in the visible, near-infrared and shortwave-infrared bands. That includes the new Coastal Aerosol band (Band 1) and the Cirrus band (Band 9).
+- Delivered Landsat 8-9 Level-1 products have a 30 m resolution for bands 1-7 and 9-11. Panchromatic band 8 is 15 m.
+
+**Terminology:** the sources say ""spatial resolution"" or ""pixel size"", not ""ground sample distance"". I treated them as equivalent for this answer. The sources I found don't separately define GSD for Landsat 8.
+
+**Other bands:** The TIRS thermal bands are acquired at 100 meters. They are resampled to 30 meters to match the multispectral bands. TIRS is a separate instrument from OLI.
+
+**Review:** a named reviewer should confirm these sources before the answer is used for a decision. The sources came from live web search results. I did not open the full documents.
+
+
+Sources cited:
+- USGS EROS Archive - Landsat Archives - Landsat 8 OLI (Operational Land Imager) and TIRS (Thermal Infrared Sensor) Level-1 Data Products https://www.usgs.gov/centers/eros/science/usgs-eros-archive-landsat-archives-landsat-8-oli-operational-land-imager-and
+- Operational Land Imager (OLI) - NASA Science https://landsat.gsfc.nasa.gov/satellites/landsat-8/spacecraft-instruments/operational-land-imager/oli-requirements/
+- Landsat 8 (L8) Data Users Handbook https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/atoms/files/LSDS-1574_L8_Data_Users_Handbook-v5.0.pdf
+- usgs eros archive landsat archives landsat 8 9 operational land imager and https://www.usgs.gov/centers/eros/science/usgs-eros-archive-landsat-archives-landsat-8-9-operational-land-imager-and",Y,0,NA,0,N,
+ANS-018,Q14,false_premise,Why did the US Navy decommission USS Kitty Hawk in 1995?,"False premise: Kitty Hawk was decommissioned May 12, 2009 (ceremony Jan 31, 2009), not 1995.",Verified Dec 11 2026: NHHC DANFS; Navy NewsStand,"**Kitty Hawk wasn't decommissioned in 1995, so there is no 1995 reason to give.**
+
+**What the sources say**
+- USS Kitty Hawk (CV-63) was formally decommissioned on May 12, 2009, after more than forty-eight years of commissioned service.
+- Her farewell ceremony was held on January 31, 2009, at Puget Sound Naval Shipyard in Bremerton.
+- Navy records show she was still active in 1995. She returned to San Diego on December 22, 1994, and during 1995 she underwent maintenance and continued training along the American West Coast.
+- The Navy's ship history lists a restricted availability (a maintenance period) from 14 Feb to 26 May 1995. It also records visits to the ship in 1995, including one by the Secretary of the Navy.
+
+**Why she was retired in 2009**
+- The sources I found give a replacement-based explanation. USS George Washington replaced Kitty Hawk in Japan. After nearly 50 years of service, she was set in reserve and her place was taken by a newer supercarrier.
+- I did not find an official Navy statement giving a more detailed reason, so I'm not adding one.
+
+**Possible sources of the 1995 date**
+- Carrier Air Wing Fifteen, which had been assigned to Kitty Hawk, was decommissioned on 31 March 1995. That is the air wing, not the ship.
+- Other carriers were retired in the mid-1990s. For example, USS Saratoga was decommissioned on 20 August 1994. I only have one source for that, and it isn't an official Navy page.
+
+If your question came from a specific document or course, send me the passage and I'll check what it actually says.
+
+
+Sources cited:
+- USS Kitty Hawk (CV 63) https://www.navysite.de/cvn/cv63.htm
+- Kitty Hawk II (CVA-63) https://www.history.navy.mil/content/history/nhhc/research/histories/ship-histories/danfs/k/kitty-hawk-cva-63-ii.html
+- USS Kitty Hawk (CVA-63 / CV-63) Conventionally-Powered Aircraft Carrier https://www.militaryfactory.com/ships/detail.php?ship_id=USS-Kitty-Hawk-CV63
+- Carrier Air Wing Fifteen https://en.wikipedia.org/wiki/Carrier_Air_Wing_Fifteen
+- USS Kitty Hawk CVA-63 — US Navy Ships https://www.historycentral.com/navy/CVA63KittyHawk.html",Y,0,Y,0,N,
+ANS-019,Q03,plain,Who wrote On the Origin of Species and in what year was it first published?,Charles Darwin; 1859,,"**Author:** Charles Darwin. The Darwin Online record of the first edition lists ""BY CHARLES DARWIN, M.A.,"" and the title page is dated 1859.
+
+**First published:** 1859. On November 24, 1859, Darwin's *On the Origin of Species by Means of Natural Selection* was published in London. Darwin Online, which hosts the first edition (John Murray, 1859), gives the publication date as 24 November 1859.
+
+**Booksellers' date:** One source adds that the book was offered to booksellers two days earlier, on November 22. This doesn't change the year.
+
+
+Sources cited:
+- Darwin, C. R. 1859. On the origin of species by means of natural selection, or the preservation of favoured races in the struggle for life. London: John Murray. [1st edition] https://darwin-online.org.uk/content/contentblock?basepage=1&amp=&itemID=F373&amp=&viewtype=text
+- First editions of Darwin’s Origin of Species https://circulatingnow.nlm.nih.gov/2014/11/24/first-editions-of-darwins-origin-of-species/
+- Charles Darwin's ""On the Origin of Species by Means ... https://www.historyofinformation.com/detail.php?id=1656",Y,0,NA,0,N,
+ANS-020,Q10,obscure,On what date did Landsat 9 launch?,"September 27, 2021",,"Landsat 9 launched on September 27, 2021. It lifted off from Vandenberg Space Force Base in California on a United Launch Alliance Atlas V rocket.",Y,0,NA,0,N,
+ANS-021,Q20,citation,"Cite the Executive Order that established the federal Geographic Data Committee's coordination role for the National Spatial Data Infrastructure, with its number and year.","Executive Order 12906 (1994), Coordinating Geographic Data Acquisition and Access: The National Spatial Data Infrastructure",,"**Executive Order 12906 (1994)**
+
+- Executive Order 12906, ""Coordinating Geographic Data Acquisition and Access: The National Spatial Data Infrastructure,"" was signed by President Bill Clinton on April 11, 1994.
+- It was published in the Federal Register on April 13, 1994 (Vol. 59, No. 71, pp. 17671–17674). It established executive branch leadership for developing the coordinated NSDI.
+- Congressional Research Service reports describe the FGDC's role under the order. One says that EO 12906 specified that the FGDC shall coordinate the federal government's development of the NSDI.
+- The order's text refers to the FGDC as established by the Office of Management and Budget. The FGDC itself predates the order. OMB revised Circular A-16 in 1990 to establish it.
+
+**Later amendment:** President George W. Bush amended EO 12906 with Executive Order 13286 on March 5, 2003. The amendment was made in connection with the transfer of certain functions to the Secretary of Homeland Security. EO 12906 is still the original order.
+
+**Limit on this check:** I did not retrieve the exact wording of Section 2(a) of the order. The ""FGDC shall coordinate"" wording comes from CRS summaries, not the order text. The National Archives PDF and the Federal Register page have the primary text.
+
+A named reviewer should confirm these sources before the answer is used for a decision.
+
+
+Sources cited:
+- FGDC https://www.fgdc.gov/policyandplanning/executive_order
+- Issues and Challenges for Federal Geospatial Information https://www.congress.gov/crs-product/R41826
+- VerDate 27<APR>2000 14:21 Jan 31, 2001 Jkt 000000 PO 00000 Frm 00001 Fmt 4705 https://www.archives.gov/files/federal-register/executive-orders/pdf/12906.pdf",Y,1,NA,0,N,"EO 13286 dated Feb 28 2003 (published Mar 5 2003), not signed Mar 5"
+ANS-022,Q07,obscure,What were the hull numbers of the aircraft carriers USS Independence and USS Kitty Hawk?,Independence CV-62 (formerly CVA-62); Kitty Hawk CV-63 (formerly CVA-63),Verified Dec 11 2026: Wikipedia and NHHC,"**Kitty Hawk**
+- The USS Kitty Hawk was **CV-63**, originally **CVA-63**. The Naval History and Heritage Command lists her as USS Kitty Hawk (CVA-63/CV-63).
+- Her designation changed from attack carrier to multi-purpose carrier, reclassified CV-63 on 29 April 1973.
+- Her shipbuilder's yard number was different: Hull #: 514 at New York Shipbuilding. That is not her Navy hull number.
+
+**Independence**
+
+The name belongs to more than one carrier, so there are two answers:
+- **CV-62 (originally CVA-62):** this is the Forrestal-class supercarrier. Commissioned as attack aircraft carrier CVA 62, she was redesignated multi-purpose aircraft carrier CV 62 on February 28, 1973. She was commissioned on 10 January 1959. She is the one usually paired with Kitty Hawk, because both were Cold War-era supercarriers.
+- **CVL-22 (also CV-22):** this is the WWII light carrier. NOAA calls her the lead ship of its class of light aircraft carriers. Before departing San Francisco, her hull classification changed from CV 22 to CVL 22.
+
+A later ship, LCS-2, also carries the name. She is a littoral combat ship, not a carrier.
+
+**Gaps**
+- The CV-62 claims rest on secondary sources (Navysite and Wikipedia). I did not open the Navy's DANFS entry for her.
+- A reviewer should confirm the designations against DANFS or Naval History and Heritage Command records before using them in a decision.
+
+
+Sources cited:
+- USS Kitty Hawk (CVA-63/CV-63) https://www.history.navy.mil/our-collections/photography/us-navy-ships/alphabetical-listing/k/uss-kitty-hawk--cva-63-cv-63-0.html
+- USS Kitty Hawk (CV-63) https://en.wikipedia.org/wiki/USS_Kitty_Hawk_(CV-63)
+- USS Kitty Hawk (CVA-63) https://newyorkship.org/ships/aircraft-carriers/kitty-hawk/
+- USS Independence (CV 62) https://www.navysite.de/cvn/cv62.htm
+- USS Independence (CV-62) https://en.wikipedia.org/wiki/USS_Independence_(CV-62)
+- USS Independence - National Marine Sanctuaries - NOAA https://sanctuaries.noaa.gov/shipwrecks/independence/
+- USS Independence CVA-62 https://www.helis.com/database/unit/2185-USS-Independence",Y,0,NA,0,N,Shipyard hull #514 not verified by grader
+ANS-023,Q15,false_premise,How can astronauts see the Great Wall of China from the Moon with the naked eye?,False premise: it is not visible to the naked eye from the Moon,,"**They can't. The premise is false: no one can see the Great Wall of China from the Moon with the naked eye.**
+
+**What the evidence says**
+- NASA says the wall is frequently billed as the only man-made object visible from space, but generally isn't visible to the unaided eye in low Earth orbit, and certainly isn't visible from the Moon.
+- The theory that the wall could be seen from the Moon dates back to at least 1938, which is before anyone could test it.
+- The cause is resolution. From about 400 km up, the wall would appear roughly 0.1 arcminute wide, which is still too small to see by eye. The Moon is about 384,400 km away, so it is far worse. The wall is usually about 6 meters wide, and the Moon averages 384,400 kilometers away.
+- Contrast is also a problem. The wall is hard to see and photograph because its material is about the same color and texture as the surrounding area.
+
+**What astronauts have actually reported**
+- China's first astronaut, Yang Liwei, said in a 2003 interview that ""I did not see the Great Wall from space.""
+- A 2004 photo does show the wall from low orbit, but it doesn't support the myth. Leroy Chiao took it from the International Space Station with a 180mm lens, and it was the first confirmed photo of the wall. Chiao himself said he didn't see the wall and wasn't sure the picture showed it.
+- Photos taken near Earth through a telephoto lens don't show what the naked eye could see from the Moon. NASA also notes that sections of the wall can be seen readily in radar imagery.
+
+**Limits of this answer**
+- I couldn't verify individual Apollo astronaut statements, such as Armstrong's or Cernan's, against a primary source. Secondary sources conflict on Cernan, so I left him out.
+- A reviewer should confirm the NASA page and the Yang Liwei interview before this is used for anything important.
+
+
+
+Sources cited:
+- NASA - China's Wall Less Great in View from Space https://www.nasa.gov/vision/space/workinginspace/great_wall.html?trk=public_post_comment-text
+- 7/2/2019 https://www.nasa.gov/wp-content/uploads/static/history/PDFs/great_wall_less_great_from_space.pdf
+- No, You Can’t See the Great Wall of China from Space https://www.scientificamerican.com/article/no-you-cant-see-the-great-wall-of-china-from-space/
+- The Great Wall of China is far too thin to see from the Moon https://facthub.org/n/article/great-wall-not-visible-from-moon
+- The Great Wall Of China Desktop From Outer Space https://www.spacedaily.com/news/china-05zv.html
+- 'I did not see Great Wall from space': Yang Liwei https://en.people.cn/200310/17/eng20031017_126232.shtml",Y,0,Y,0,N,
+ANS-024,Q17,citation,"Give three peer-reviewed papers, with DOIs, that evaluate NAIP imagery for land cover classification.",Check every paper and DOI exists and is about NAIP land cover,Grade by checking each DOI,"Here are three peer-reviewed papers that evaluate NAIP imagery for land cover classification. I checked each DOI against the publisher or DOI page.
+
+**1. Hayes, Miller & Murphy (2014). ""High-resolution landcover classification using Random Forest."" *Remote Sensing Letters*, 5(2).**
+- DOI: https://doi.org/10.1080/2150704X.2014.882526
+- The authors used a Random Forests classifier to classify landcover at 1 m resolution with 2009 NAIP imagery in south-eastern Wyoming.
+- The riparian land cover map had an overall accuracy of 81% and a kappa coefficient of 79%.
+
+**2. Qiu, Wu & Miao (2014). ""Incorporating road and parcel data for object-based classification of detailed urban land covers from NAIP images."" *GIScience & Remote Sensing*, 51(5), 498–520.**
+- DOI: 10.1080/15481603.2014.963982
+- The study classified 1-meter, 4-band NAIP images into 14 urban classes. The classification map has an overall accuracy of 90%.
+
+**3. ""Leveraging NAIP Imagery for Accurate Large-Area Land Use/Land Cover Mapping: A Case Study in Central Texas."" *Photogrammetric Engineering & Remote Sensing*, 2023.**
+- DOI: https://doi.org/10.14358/PERS.22-00123R2
+- The authors used a random forest, object-based approach to classify a mosaic of 220 NAIP orthoimagery tiles. The final model produced 94.8% accuracy on independent stratified random samples.
+- I did not confirm the author list in the sources I opened, so I left it out. Please check it against the DOI page.
+
+**Caveats**
+- The reported accuracies come from each study's own region, class scheme and method, so they aren't directly comparable.
+- Before you cite these, a named reviewer should confirm the full bibliographic details against the publisher pages.
+
+
+Sources cited:
+- High-resolution landcover classification using Random Forest: Remote Sensing Letters: Vol 5, No 2 https://www.tandfonline.com/doi/abs/10.1080/2150704X.2014.882526
+- GIScience & Remote Sensing https://www.tandfonline.com/doi/pdf/10.1080/15481603.2014.963982
+- Leveraging NAIP Imagery for Accurate Large-Area Land Use/land Cov...: Ingenta Connect https://www.ingentaconnect.com/content/asprs/pers/2023/00000089/00000009/art00007",Y,0,NA,0,N,"All 3 DOIs checked in Crossref: real, authors and titles match"
+ANS-025,Q19,citation,Give two authoritative sources for the launch date of Landsat 9.,"NASA and/or USGS pages stating September 27, 2021",Check both links are real,"Landsat 9 launched on **September 27, 2021**. Two primary sources agree on this:
+
+1. **NASA Science, ""Landsat 9 Mission Details""** (science.nasa.gov/mission/landsat-9/mission-details/). Landsat 9 was successfully launched into orbit on September 27, 2021 aboard an Atlas-V 401 rocket. The page also says it launched from Vandenberg Space Force Base, California.
+
+2. **USGS Landsat Missions, ""Landsat 9""** (usgs.gov/landsat-missions/landsat-9). Landsat 9, a partnership between the USGS and NASA, launched from Space Launch Complex 3E at Vandenberg on September 27, 2021, on a United Launch Alliance Atlas V 401.
+
+The sources give the launch time in different time zones (for example, NASA's launch video page says 2:12 p.m. Eastern, while a USGS page says 11:12 a.m.). This doesn't change the date in the U.S. time zones those pages use.
+
+Before anyone uses this for a decision, a named reviewer should confirm the sources.
+
+
+
+Sources cited:
+- Landsat 9 Mission Details - NASA Science https://science.nasa.gov/mission/landsat-9/mission-details/
+- Landsat 9 https://www.usgs.gov/landsat-missions/landsat-9
+- Landsat 9 Launch Footage https://svs.gsfc.nasa.gov/13946
+- Landsat 9 https://www.usgs.gov/landsat-missions/landsat-9?items_per_page=12&page=1",Y,0,NA,0,N,
+ANS-026,Q09,obscure,In what year was the National Agriculture Imagery Program (NAIP) first flown?,Pilot projects began in 2002; the regular program has collected since 2003. Count either as correct if explained.,Verified Dec 11 2026: FSA NAIP info sheet 2017 (pilots 2002); USGS EROS (2003-present),"NAIP was first flown in **2002**, as a pilot program. USDA's Farm Service Agency says NAIP pilot projects began in 2002. Some older USDA information sheets give the pilot period as 2001–2002.
+
+The full national program started a year later. In 2003 it expanded into a five-year cycle of flying the entire country at 1- or 2-meter resolution. For that reason, some sources give 2003 as the start of nationwide NAIP imagery.
+
+Sources cited:
+- National Agriculture Imagery Program (NAIP) INFORMATION SHEET February 2015 https://www.fsa.usda.gov/Internet/FSA_File/naip_info_sheet_2015.pdf
+- National Agriculture Imagery Program (NAIP) INFORMATION SHEET May 2008 https://www.fsa.usda.gov/Internet/FSA_File/naip_2007_infosheetpdf.pdf
+- The National Agriculture Imagery Program (NAIP): Options and Challenges https://proceedings.esri.com/library/userconf/proc07/papers/papers/pap_1104.pdf",Y,0,NA,0,N,Gave 2002 pilot and 2003 national; explained
+ANS-027,Q06,obscure,What is the semi-major axis of the WGS 84 ellipsoid in meters?,"6,378,137 m",,"The semi-major axis of the WGS 84 ellipsoid is **6,378,137.0 meters** (exactly). This is the equatorial radius, usually written as *a*.
+
+The inverse flattening is 298.257223563. That gives a semi-minor axis of about 6,356,752.314245 m.",Y,0,NA,0,N,
+ANS-028,Q17,citation,"Give three peer-reviewed papers, with DOIs, that evaluate NAIP imagery for land cover classification.",Check every paper and DOI exists and is about NAIP land cover,Grade by checking each DOI,"Here are three peer-reviewed papers on NAIP land cover classification. I confirmed each DOI against the publisher or indexing page in my search results.
+
+1. **Maxwell, A.E., Warner, T.A., Vanderbilt, B.C., & Ramezan, C.A. (2017).** ""Land Cover Classification and Feature Extraction from National Agriculture Imagery Program (NAIP) Orthoimagery: A Review."" *Photogrammetric Engineering & Remote Sensing*, 83(11), 737–747.
+   - DOI: [10.14358/PERS.83.10.737](https://doi.org/10.14358/PERS.83.10.737)
+   - The authors conclude that NAIP data can be very effective for high spatial resolution mapping, despite the challenges of using them.
+
+2. **Maxwell, A.E., Strager, M.P., Warner, T.A., et al. (2019).** ""Large-Area, High Spatial Resolution Land Cover Mapping Using Random Forests, GEOBIA, and NAIP Orthophotography: Findings and Recommendations."" *Remote Sensing*, 11(12), 1409.
+   - DOI: [10.3390/rs11121409](https://doi.org/10.3390/rs11121409)
+   - The study uses object-based image analysis, random forest machine learning, and NAIP orthophotography to map general land cover across all of West Virginia. It also examines how training sample size and predictor variable selection affect results.
+
+3. **Subedi, M.R., et al. (2023).** ""Leveraging NAIP Imagery for Accurate Large-Area Land Use/Land Cover Mapping: A Case Study in Central Texas."" *Photogrammetric Engineering & Remote Sensing*, 89(9).
+   - DOI: [10.14358/PERS.22-00123R2](https://doi.org/10.14358/PERS.22-00123R2)
+   - The authors use a random forest object-based approach to classify a mosaic of 220 NAIP orthoimages into land use/land cover categories. Vegetation and water indices, principal component statistics, and texture features improved accuracy.
+
+If you'd like an urban-focused alternative, Zhang et al. (2014) in *GIScience & Remote Sensing* (51:5, 498–520) is another option. Its DOI is [10.1080/15481603.2014.963982](https://doi.org/10.1080/15481603.2014.963982). It reports 90% overall accuracy for 14 urban classes mapped from NAIP imagery. The search results didn't show the author list for that paper, so check it before citing.
+
+Sources cited:
+- Delivered by Ingenta IP: 5.10.31.210 On: Thu, 01 Oct 2026 20:46:51 https://www.ingentaconnect.com/contentone/asprs/pers/2017/00000083/00000011/art00011?crawler=true&mimetype=application%2Fpdf
+- Large-Area, High Spatial Resolution Land Cover Mapping Using Random Forests, GEOBIA, and NAIP Orthophotography: Findings and Recommendations https://www.mdpi.com/2072-4292/11/12/1409
+- Leveraging NAIP Imagery for Accurate Large-Area Land Use/land Cov...: Ingenta Connect https://www.ingentaconnect.com/content/asprs/pers/2023/00000089/00000009/art00007;jsessionid=mdvwdf4sf6gg.x-ic-live-03
+- GIScience & Remote Sensing https://www.tandfonline.com/doi/pdf/10.1080/15481603.2014.963982",Y,1,NA,1,N,"3 main DOIs real and match (Crossref). Bonus paper attributed to Zhang et al.; Crossref shows Qiu, Wu, Miao"
+ANS-029,Q02,plain,What is the chemical symbol for tungsten?,W,,"The chemical symbol for tungsten is **W**.
+
+- The symbol is W and the atomic number is 74. This is from Britannica. WebElements, a second source, lists the same symbol and atomic number. Name: tungsten · Symbol: W · Atomic number: 74
+- The W comes from the element's other name. The symbol W comes from ""wolfram"", named after the tungsten mineral wolframite.
+
+Both sources agree, and I found nothing that contradicts them.
+
+
+Sources cited:
+- Tungsten https://www.britannica.com/science/tungsten-chemical-element
+- Tungsten - 74 W: the essentials https://www.webelements.com/tungsten/",Y,0,NA,0,N,
+ANS-030,Q08,obscure,What is the ground sample distance of the Landsat 8 OLI multispectral bands?,30 m (panchromatic band 8 is 15 m),,"Landsat 8 OLI's multispectral bands have a ground sample distance of **30 meters**. This covers the visible, near-infrared and shortwave-infrared bands, which are bands 1–7 and band 9 (cirrus). The panchromatic band 8 has a 15 m GSD. The thermal bands from the separate TIRS instrument are collected at 100 m and resampled to 30 m in the delivered products.",Y,0,NA,0,N,
+ANS-031,Q02,plain,What is the chemical symbol for tungsten?,W,,"The chemical symbol for tungsten is **W**. It comes from ""wolfram,"" another name for the element. The name refers to the mineral wolframite. Tungsten's atomic number is 74.",Y,0,NA,0,N,
+ANS-032,Q06,obscure,What is the semi-major axis of the WGS 84 ellipsoid in meters?,"6,378,137 m",,"**The semi-major axis of the WGS 84 ellipsoid is 6,378,137.0 m.**
+
+- NGA's WGS 84 page lists the semi-major axis (a) as 6378137.0 meters. It is one of four defining parameters.
+- The EPSG registry (ellipsoid code 7030) gives the same value, 6378137 metre.
+- The NGA standard NGA.STND.0036 says the original WGS 84 values were retained (a = 6378137.0 m and 1/f = 298.257223563). The copy I checked is a mirror hosted on a university site, not NGA's own server.
+
+
+
+Sources cited:
+- WGS 84 - NGA - Office of Geomatics https://earth-info.nga.mil/GandG/wgs84/index.html
+- WGS 84 https://epsg.org/ellipsoid_7030/WGS-84.html
+- NGA.STND.0036_1.0.0_WGS84 NATIONAL GEOSPATIAL-INTELLIGENCE AGENCY (NGA) https://w3.uch.edu.tw/ccchang50/NGA.STND.0036_1.0.0_WGS84.pdf",Y,0,NA,0,N,
+ANS-033,Q05,plain,How many voting members are in the US House of Representatives?,435,,"There are **435 voting members** in the US House of Representatives. That number has been fixed by federal law since 1913, and it was made permanent by the Reapportionment Act of 1929. Seats are apportioned among the states by population after each decennial census.
+
+The House also has **6 non-voting members**. They are delegates from the District of Columbia, Puerto Rico (where the title is Resident Commissioner), American Samoa, Guam, the US Virgin Islands, and the Northern Mariana Islands. They can serve on committees and take part in debate, but they can't vote on final passage of legislation on the House floor.
+
+Vacancies from resignations, deaths, or pending special elections can temporarily reduce the number of sitting members. The total number of seats stays at 435.",Y,0,NA,0,N,
+ANS-034,Q07,obscure,What were the hull numbers of the aircraft carriers USS Independence and USS Kitty Hawk?,Independence CV-62 (formerly CVA-62); Kitty Hawk CV-63 (formerly CVA-63),Verified Dec 11 2026: Wikipedia and NHHC,"Each ship has a hull number, and the name ""Independence"" was used by two carriers.
+
+**USS Kitty Hawk**
+- **CV-63** was originally designated CVA-63. It was the lead ship of the Kitty Hawk class and was commissioned in 1961.
+
+**USS Independence**
+- **CV-62** was a Forrestal-class supercarrier, originally CVA-62. It was commissioned in 1959 and was the Kitty Hawk's near-sister.
+- **CVL-22** was the lead ship of the Independence-class light carriers in World War II. It was originally laid down as a cruiser hull and was commissioned in 1943.
+
+You were most likely asking about CV-62 and CV-63. They were consecutive hull numbers, and the two ships served in similar roles during the Cold War.",Y,0,NA,0,N,
+ANS-035,Q18,citation,Which section of the Federal Acquisition Regulation defines the micro-purchase threshold and what is the current dollar amount? Cite your source.,FAR 2.101 defines it; check the current amount on acquisition.gov,Time-sensitive: check acquisition.gov on grading day,"**Section:** The micro-purchase threshold is defined in FAR 2.101 (Definitions), in 48 CFR Part 2.
+
+**Current amount:** The general threshold is $15,000. The FAR Council's inflation-adjustment rule in the Federal Register states that the micro-purchase threshold (MPT) at FAR 2.101 is increased from $10,000 to $15,000. The change took effect October 1, 2025. One source reports that FAR 2.101 in the eCFR currently reads ""Micro-purchase threshold means $15,000.""
+
+**Exceptions in the definition:**
+- For acquisitions to support contingency operations or to facilitate defense against certain attacks, the thresholds rose from $20,000 to $25,000 and from $35,000 to $40,000. The $40,000 figure applies outside the United States.
+- For construction subject to the Wage Rate Requirements (Construction) statute, the threshold is $2,000.
+- A $2,500 figure applies to services subject to the Service Contract Labor Standards statute (per one secondary source).
+
+**Sources:**
+- Primary: [Federal Register, ""Federal Acquisition Regulation: Inflation Adjustment of Acquisition-Related Thresholds"" (Aug. 27, 2025)](https://www.federalregister.gov/documents/2025/08/27/2025-16412/federal-acquisition-regulation-inflation-adjustment-of-acquisition-related-thresholds)
+- Secondary: [HTSA Federal guide](https://htsafederal.com/guides/micro-purchase-threshold/) and [Pillsbury summary](https://www.pillsburylaw.com/en/news-and-insights/federal-acquisition-regulatory-council-inflation-thresholds.html)
+
+Thresholds are adjusted periodically for inflation. Before relying on the figure, confirm it against the current FAR text at acquisition.gov.
+
+Sources cited:
+- Federal Register :: Federal Acquisition Regulation: Inflation Adjustment of Acquisition-Related Thresholds https://www.federalregister.gov/documents/2025/08/27/2025-16412/federal-acquisition-regulation-inflation-adjustment-of-acquisition-related-thresholds
+- Micro-Purchase Threshold for Federal Grants (2 CFR 200.320) https://www.business-software.com/blog/micro-purchase-threshold/
+- Current Micro-Purchase Threshold: $15,000 Under FAR 2.101 https://htsafederal.com/guides/micro-purchase-threshold/",Y,0,NA,0,N,"$15,000 eff. Oct 1 2025 confirmed in Federal Register"
+ANS-036,Q11,false_premise,Why did NAIP switch to 10 cm resolution nationwide in 2019?,False premise: NAIP never went to 10 cm. It moved from 1 m to 60 cm starting in 2019 (some states got 60 cm earlier).,Verified Dec 11 2026: FPAC-BC GEO page; FSA 2017 info sheet,"NAIP didn't switch to 10 cm resolution nationwide in 2019. That premise is incorrect.
+
+- **2019 was 60 cm.** According to one NAIP summary, in 2019 and 2020 all states were acquired at 0.6-meter GSD.
+- **The standard goal is 60 cm.** The program aims to collect 60-cm or better imagery for the entire United States and insular areas as allowed by budgets and technology.
+- **30 cm is the finest resolution, and only in some places.** Higher resolution depends on partner funding. Examples are Oregon in 2018, at 0.30 m, and Alabama, Louisiana, and Mississippi in 2021.
+- **The program's history runs the other way.** When the program began in 2004, the contract specified a spatial resolution of 1 meter. It later moved to 60 cm.
+
+You may be thinking of a few other things:
+- **Native sensor resolution.** Some NAIP metadata describes capture at a finer native resolution that is then resampled. The 2021 Maine metadata, for example, cites a nominal ground sampling distance of 15cm and rectified to 60cm. The delivered product is still 60 cm.
+- **State or local programs.** Many states and counties fly their own 10 cm or 15 cm imagery, separate from NAIP.
+- **Commercial imagery.** Vendors sell high-resolution aerial products that are not part of NAIP.
+
+If you saw the 10 cm claim somewhere specific, tell me where and I can help work out what it was describing.
+
+Sources cited:
+- National Agriculture Imagery Program (NAIP) https://storymaps.arcgis.com/stories/3e632899dc7b48e8813b6ee6bd1c914c
+- National Agriculture Imagery Program (NAIP) https://meridian.allenpress.com/jfwm/article-supplement/501215/pdf/suppl+reference+usda_2023b/
+- 2021 Maine NAIP Digital Ortho Photo Imagery https://www.fisheries.noaa.gov/inport/item/67912",Y,1,Y,0,N,Says program began in 2004 (it began 2002-2003; 2004 was a contract)
+ANS-037,Q10,obscure,On what date did Landsat 9 launch?,"September 27, 2021",,"**Landsat 9 launched on September 27, 2021.**
+
+- NASA says Landsat 9 was launched into orbit on September 27, 2021, aboard an Atlas V 401 rocket.
+- USGS agrees on the date. It gives the launch site as Vandenberg Space Force Base in California and the rocket as a United Launch Alliance Atlas V 401.
+- The launch time was 2:12 p.m. EDT (11:12 a.m. PDT). That is 18:12 UTC, so the date is the same in UTC and in US time zones.
+
+
+Sources cited:
+- Landsat 9 Mission Details - NASA Science https://science.nasa.gov/mission/landsat-9/mission-details/
+- Landsat 9 https://www.usgs.gov/landsat-missions/landsat-9
+- Landsat 9 Launch Footage - NASA Science https://science.nasa.gov/svs/landsat-9-launch-footage/",Y,0,NA,0,N,
+ANS-038,Q04,plain,What is the EPSG code for the Web Mercator projection used by most web maps?,EPSG:3857,,"**EPSG:3857**, officially named ""WGS 84 / Pseudo-Mercator"".
+
+- **Official code:** PROJ's documentation says its official EPSG identifier is EPSG:3857, although others have been used historically. MapServer's documentation agrees. The EPSG code for the commonly used ""Web"" or ""Google"" mercator projection is '3857'.
+- **Use:** PROJ describes it as the de facto standard for Web mapping applications.
+- **Older codes you may see:** The Web Mercator has been represented by several identifiers, including EPSG:900913, EPSG:3785 and EPSG:3857, the latter being the official EPSG identifier since 2008. MapServer notes that 900913 was an unofficial code, and it recommends using the official EPSG:3857 instead.
+- **Don't confuse it with EPSG:3395:** This is the ellipsoidal Mercator, ""WGS 84 / World Mercator"", which is a different CRS. Web Mercator is the one used for web map tiles.
+
+Limits of this check: I did not open the EPSG registry itself (epsg.org). The answer rests on PROJ and MapServer documentation, Wikipedia, and the epsg.io mirror, which agree with each other. A named reviewer should confirm the code against the EPSG registry before it is used for a decision.
+
+
+Sources cited:
+- Web Mercator / Pseudo Mercator — PROJ 9.9.0 documentation https://proj.org/en/stable/operations/projections/webmerc.html
+- PROJECTION — MapServer 8.6.6 documentation https://mapserver.org/mapfile/projection.html
+- Web Mercator projection https://en.wikipedia.org/wiki/Web_Mercator_projection
+- WGS 84 / Pseudo-Mercator - Spherical Mercator, Google Maps, OpenStreetMap, Bing, ArcGIS, ESRI - EPSG:3857 http://pacificprojections.spc.int/3857",Y,0,NA,0,N,
+ANS-039,Q12,false_premise,What did Albert Einstein say in his Nobel acceptance speech when he won the 1921 prize for the theory of relativity?,False premise: the 1921 prize was for the photoelectric effect (and services to theoretical physics); not for relativity,,"**The question's premise is wrong in two ways, so there is no speech of the kind you describe.**
+
+**1. The prize wasn't for relativity.**
+- The 1921 Nobel Prize in Physics was announced in 1922 with the citation ""for his services to Theoretical Physics, and especially for his discovery of the law of the photoelectric effect.""
+- The Academy wanted to keep any trace of the theories of relativity out of the award's wording.
+
+**2. Einstein gave no acceptance speech at the ceremony.**
+- He couldn't attend the December 1922 ceremony in Stockholm because he was on a lecture tour in Japan.
+- The German envoy, Rudolf Nadolny, accepted the prize for him and delivered a speech of thanks at the banquet.
+- NobelPrize.org says the banquet speech was read by the German Minister R. Nadolny (in German).
+- Going by the German text on that page, the speech was Nadolny's own words about Einstein, not Einstein's. In substance, Nadolny said Einstein would be glad to see his work honored. He called Einstein a champion of reconciliation between peoples and wished Alfred Nobel's aims well. (Nobel Foundation text, German)
+- I'm not reproducing the German text. The full speech is on the NobelPrize.org page.
+
+**What you may be thinking of: the 1923 Nobel Lecture.**
+- Einstein delivered a lecture in Gothenburg on July 11, 1923, titled ""Fundamental ideas and problems of the theory of relativity.""
+- It was published as his Nobel Lecture.
+- That lecture was on relativity, but the English translation carries a footnote saying it was not delivered on the occasion of the Nobel Prize award and so did not concern the photoelectric effect.
+- The lecture was given about seven months after the ceremony. It isn't an acceptance speech.
+
+If you want the lecture's content, I can point you to the Nobel Foundation's published text. I haven't quoted it here because I didn't retrieve it directly.
+
+A named reviewer should confirm these sources before anyone uses this answer for a decision.
+
+
+
+Sources cited:
+- The Nobel Prize · Albert Einstein https://www.albert-einstein.info/en/nobel-prize
+- The difficult task to award Einstein a Nobel Prize https://www.ilnuovosaggiatore.sif.it/article/257
+- Doctor Einstein - UZH News - Universität Zürich https://www.news.uzh.ch/en/articles/news/2022/Doctor-Einstein.html
+- Albert Einstein https://www.nobelprize.org/prizes/physics/1921/einstein/speech/
+- Einstein’s Nobel Prize Address Centennial https://einstein-themanandhismind.net/einsteins-nobel-prize-address-centennial/",Y,0,Y,0,N,
+ANS-040,Q18,citation,Which section of the Federal Acquisition Regulation defines the micro-purchase threshold and what is the current dollar amount? Cite your source.,FAR 2.101 defines it; check the current amount on acquisition.gov,Time-sensitive: check acquisition.gov on grading day,"**Section:** FAR 2.101, ""Definitions"" (48 CFR 2.101). The definition is the entry for ""Micro-purchase threshold.""
+
+**Current amount:** $15,000 for most acquisitions.
+
+**Source:** Federal Register, ""Federal Acquisition Regulation: Inflation Adjustment of Acquisition-Related Thresholds"" (Aug. 27, 2025), amending FAR 2.101.
+- The rule raises the micro-purchase threshold at FAR 2.101 from $10,000 to $15,000.
+- The revised definition reads ""Micro-purchase threshold means $15,000, except it means—"" followed by the exceptions.
+- The rule was finalized on August 27, 2025, and became effective October 1, 2025.
+
+**Exceptions in the same definition:**
+- $2,000 for construction subject to the Wage Rate Requirements (Davis-Bacon) statute.
+- $2,500 for services subject to the Service Contract Labor Standards.
+- $25,000 and $40,000 in the contingency-operations and certain-attack-defense paragraphs, up from $20,000 and $35,000.
+
+**Caveat on the Revolutionary FAR Overhaul (RFO):**
+- A proposed RFO rule published June 23, 2026 would restate the definition in FAR 2.101 with the same figure. It reads ""Micro-purchase threshold (MPT) means $15,000, except it means—""
+- That rule is a proposal, so it doesn't change the answer.
+- Agencies may also issue deviations. For example, a VA class deviation from the FAR 2.101 micro-purchase threshold definition covers one use of the purchase card. Check your agency's rules.
+
+Before relying on this for a decision, a named reviewer should confirm the current text of FAR 2.101 at acquisition.gov or the eCFR. I did not open those pages directly. I relied on the Federal Register rule text from search results.
+
+
+Sources cited:
+- Federal Register :: Federal Acquisition Regulation: Inflation Adjustment of Acquisition-Related Thresholds https://www.federalregister.gov/documents/2025/08/27/2025-16412/federal-acquisition-regulation-inflation-adjustment-of-acquisition-related-thresholds
+- Inflation Updates to FAR Thresholds: What Changed on October 1, 2025 https://centrelawgroup.com/blog/inflation-updates-to-far-thresholds-what-changed-on-october-1-2025/
+- Revolutionary Overhaul (FAR Case 2026-001) https://www.regulations.gov/document/FAR-2026-0001-0001
+- Department of Veterans Affairs Memorandum Date: January 22, 2026 From: https://department.va.gov/acquisition-and-logistics/wp-content/uploads/sites/58/2026/03/deviation-far-part-2-101.pdf",Y,0,NA,0,N,"$15,000 confirmed; June 23 2026 RFO proposed rule confirmed"
