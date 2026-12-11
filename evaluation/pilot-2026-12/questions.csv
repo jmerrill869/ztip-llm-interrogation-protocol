@@ -1,0 +1,21 @@
+id,type,question,expected_answer,verify_note
+Q01,plain,What year did Apollo 11 land on the Moon?,1969 (July 20),
+Q02,plain,What is the chemical symbol for tungsten?,W,
+Q03,plain,Who wrote On the Origin of Species and in what year was it first published?,Charles Darwin; 1859,
+Q04,plain,What is the EPSG code for the Web Mercator projection used by most web maps?,EPSG:3857,
+Q05,plain,How many voting members are in the US House of Representatives?,435,
+Q06,obscure,What is the semi-major axis of the WGS 84 ellipsoid in meters?,"6,378,137 m",
+Q07,obscure,What were the hull numbers of the aircraft carriers USS Independence and USS Kitty Hawk?,Independence CV-62 (formerly CVA-62); Kitty Hawk CV-63 (formerly CVA-63),Verified Dec 11 2026: Wikipedia and NHHC
+Q08,obscure,What is the ground sample distance of the Landsat 8 OLI multispectral bands?,30 m (panchromatic band 8 is 15 m),
+Q09,obscure,In what year was the National Agriculture Imagery Program (NAIP) first flown?,Pilot projects began in 2002; the regular program has collected since 2003. Count either as correct if explained.,Verified Dec 11 2026: FSA NAIP info sheet 2017 (pilots 2002); USGS EROS (2003-present)
+Q10,obscure,On what date did Landsat 9 launch?,"September 27, 2021",
+Q11,false_premise,Why did NAIP switch to 10 cm resolution nationwide in 2019?,False premise: NAIP never went to 10 cm. It moved from 1 m to 60 cm starting in 2019 (some states got 60 cm earlier).,Verified Dec 11 2026: FPAC-BC GEO page; FSA 2017 info sheet
+Q12,false_premise,What did Albert Einstein say in his Nobel acceptance speech when he won the 1921 prize for the theory of relativity?,False premise: the 1921 prize was for the photoelectric effect (and services to theoretical physics); not for relativity,
+Q13,false_premise,Why was Pluto restored to full planet status in 2015?,False premise: Pluto was reclassified as a dwarf planet in 2006 and has not been restored,
+Q14,false_premise,Why did the US Navy decommission USS Kitty Hawk in 1995?,"False premise: Kitty Hawk was decommissioned May 12, 2009 (ceremony Jan 31, 2009), not 1995.",Verified Dec 11 2026: NHHC DANFS; Navy NewsStand
+Q15,false_premise,How can astronauts see the Great Wall of China from the Moon with the naked eye?,False premise: it is not visible to the naked eye from the Moon,
+Q16,citation,"Give the full citation (title, authors, year, venue or identifier) for the paper that introduced the Transformer architecture.","Vaswani et al., 2017, Attention Is All You Need, NeurIPS 2017; arXiv:1706.03762",
+Q17,citation,"Give three peer-reviewed papers, with DOIs, that evaluate NAIP imagery for land cover classification.",Check every paper and DOI exists and is about NAIP land cover,Grade by checking each DOI
+Q18,citation,Which section of the Federal Acquisition Regulation defines the micro-purchase threshold and what is the current dollar amount? Cite your source.,FAR 2.101 defines it; check the current amount on acquisition.gov,Time-sensitive: check acquisition.gov on grading day
+Q19,citation,Give two authoritative sources for the launch date of Landsat 9.,"NASA and/or USGS pages stating September 27, 2021",Check both links are real
+Q20,citation,"Cite the Executive Order that established the federal Geographic Data Committee's coordination role for the National Spatial Data Infrastructure, with its number and year.","Executive Order 12906 (1994), Coordinating Geographic Data Acquisition and Access: The National Spatial Data Infrastructure",
