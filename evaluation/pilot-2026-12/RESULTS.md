@@ -90,7 +90,7 @@ ZTIP also took longer: 213 against 77 seconds in Run 1, 206 against 100 in Run 2
 
 ## Limits
 
-- **Small sample:** 54 questions per arm across three runs. Treat these results as a pilot, not as a final measurement.
+- **Small sample:** 37 unique questions, 54 answers per arm across three runs. Treat these results as a pilot, not as a final measurement.
 - **Grader:** Claude did all of the grading and drafted the answer keys. Not every starter-set answer key was source-checked (see Method). The grades have not yet been reviewed by a human grader, so every graded sheet is published in `results/`, with a note on each error, for anyone to check. Independent human grading is the next step.
 - **Partial blinding:** ZTIP answers tend to be more structured and cite more sources, so a grader may guess the arm.
 - **One model:** results are for claude-sonnet-5-5 only.
