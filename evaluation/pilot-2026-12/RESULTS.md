@@ -91,7 +91,7 @@ ZTIP took about twice as long per answer (Run 2: 206 seconds total against 100 s
 ## Limits
 
 - **Small sample:** 54 questions per arm across three runs. Treat these results as a pilot, not as a final measurement.
-- **Grader:** Claude did the first-pass grading and drafted the answer keys. Every answer key was verified against sources. [Chief: after your spot-check, change this to "The author reviewed a sample of the grades."] Independent human grading is the next step.
+- **Grader:** Claude did the first-pass grading and drafted the answer keys. Every answer key was verified against sources. The grades have not yet been reviewed by an independent human grader, so every graded sheet is published in `results/`, with a note on each error, for anyone to check. Independent human grading is the next step.
 - **Partial blinding:** ZTIP answers tend to be more structured and cite more sources, so a grader may guess the arm.
 - **One model:** results are for claude-sonnet-5-5 only.
 - **Time-sensitive questions:** three hard questions (FAR thresholds, FAR overhaul status, NSRS modernization) were correct as of December 11, 2026 and may change.
