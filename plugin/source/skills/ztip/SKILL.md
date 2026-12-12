@@ -15,7 +15,7 @@ metadata:
   author: "James Merrill"
 ---
 
-# ZTIP: Zero-Trust Interrogation Protocol v1.2
+# ZTIP: Zero-Trust Interrogation Protocol v1.2, by James Merrill
 
 ZTIP treats every material claim in an AI answer as unverified until it is traced to a real source that actually supports it. It combines two disciplines:
 
