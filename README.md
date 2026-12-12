@@ -4,7 +4,9 @@
 
 Author: James Merrill · Version 1.2 · December 2026
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25026656.svg)](https://doi.org/10.5281/zenodo.25026656)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25026656.svg)](https://doi.org/10.5281/zenodo.25026656) [![Hugging Face Space](https://img.shields.io/badge/%F0%9F%A4%97%20Live%20demo-Hugging%20Face-yellow)](https://huggingface.co/spaces/Jmerrill86/ZTIP)
+
+**Live demo:** try ZTIP in your browser at [huggingface.co/spaces/Jmerrill86/ZTIP](https://huggingface.co/spaces/Jmerrill86/ZTIP) (bring your own Anthropic API key).
 
 📄 **[Read the manuscript, v1.2 (PDF)](ZTIP_Research_Manuscript_v1.2.pdf)**
 
