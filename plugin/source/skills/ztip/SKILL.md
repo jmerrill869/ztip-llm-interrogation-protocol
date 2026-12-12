@@ -11,7 +11,7 @@ description: >
   supports them, graded on the FM 2-22.3 A-F / 1-6 scales. Accepts an
   optional mode: OFF, STANDARD (default), SILENT, or HARD_GATE.
 metadata:
-  version: "1.2.0"
+  version: "1.2.1"
   author: "James Merrill"
 ---
 
@@ -76,6 +76,7 @@ For each claim, find and open the source with web search or fetch, and check bot
 Both must be **Yes** to pass. A real source that does not contain the claim **fails**. A failed claim is **stripped**: not summarized, softened, or kept in weaker form.
 
 - Never invent or "fill in" a citation, DOI, section number, or quote. A missing source is a strip, not a gap to fill.
+- Search for a source by event, document, and directory names as well as by person and place. A name search missing a document does not prove the document does not exist.
 - Check that every link actually opens. A broken link fails condition 1 until a working one is found.
 - If no search or fetch tool is available, the gate cannot be run properly: pass only claims whose source the user supplied in this conversation, mark everything else as failing, and state in the record that sources were not live-verified.
 

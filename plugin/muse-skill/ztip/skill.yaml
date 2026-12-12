@@ -1,0 +1,5 @@
+name: "ztip"
+title: "ZTIP: Zero-Trust Interrogation Protocol"
+description: "Verify AI answers and drafts through James Merrill's six-stage ZTIP v1.2 protocol, tracing every material claim to a real human-written source, grading evidence A-F / 1-6, and stripping what fails. Use when the user asks to run ZTIP, source-gate, interrogate, or verify a claim or draft, and for every inbound content draft."
+category: "Work and knowledge"
+include_in_prompt: true
