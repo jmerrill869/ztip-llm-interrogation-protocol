@@ -6,6 +6,7 @@ The review record mirrors the ZTIP Review Worksheet. Append it after the sealed 
 
 ```
 ═══════════════ ZTIP REVIEW RECORD ═══════════════
+ZTIP v1.2.1 (Zero-Trust Interrogation Protocol, by James Merrill)
 Mode:             STANDARD | SILENT | HARD_GATE
 Decision supported: <what someone will do with this answer>
 Original prompt:  <as given>
@@ -52,6 +53,7 @@ Unverified claims removed: C-03
 
 ```
 ═══════════════ ZTIP REVIEW RECORD ═══════════════
+ZTIP v1.2.1 (Zero-Trust Interrogation Protocol, by James Merrill)
 Mode:             STANDARD
 Decision supported: whether to register in SAM before bidding
 Reframed prompt:  SAM registration timing requirement in the current FAR
