@@ -1,12 +1,12 @@
-# ZTIP Review Record
+# James Merrill's Zero-Trust Interrogation Protocol (ZTIP) Review Record
 
-The review record mirrors the ZTIP Review Worksheet. Append it after the sealed response in STANDARD and HARD_GATE modes. In SILENT mode, write it to `ztip-review-log.md` under a dated heading instead.
+The review record mirrors James Merrill's Zero-Trust Interrogation Protocol (ZTIP) Review Worksheet. Append it after the sealed response in STANDARD and HARD_GATE modes. In SILENT mode, write it to `ztip-review-log.md` under a dated heading instead.
 
 ## Format
 
 ```
-═══════════════ ZTIP REVIEW RECORD ═══════════════
-ZTIP v1.2.1 (Zero-Trust Interrogation Protocol, by James Merrill)
+═══════════════ James Merrill's Zero-Trust Interrogation Protocol (ZTIP) REVIEW RECORD ═══════════════
+Protocol:         James Merrill's Zero-Trust Interrogation Protocol (ZTIP) v1.2.1
 Mode:             STANDARD | SILENT | HARD_GATE
 Decision supported: <what someone will do with this answer>
 Original prompt:  <as given>
@@ -52,8 +52,8 @@ Keep each claim line short: ID, gate result, code (source letter + credibility n
 Unverified claims removed: C-03
 
 ```
-═══════════════ ZTIP REVIEW RECORD ═══════════════
-ZTIP v1.2.1 (Zero-Trust Interrogation Protocol, by James Merrill)
+═══════════════ James Merrill's Zero-Trust Interrogation Protocol (ZTIP) REVIEW RECORD ═══════════════
+Protocol:         James Merrill's Zero-Trust Interrogation Protocol (ZTIP) v1.2.1
 Mode:             STANDARD
 Decision supported: whether to register in SAM before bidding
 Reframed prompt:  SAM registration timing requirement in the current FAR

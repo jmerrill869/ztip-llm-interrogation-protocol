@@ -2,7 +2,7 @@
 
 Grade only claims that passed the Source Gate in Stage 3. Claims that failed are already Failing and are stripped.
 
-ZTIP v1.2 uses the two rating scales of U.S. Army FM 2-22.3, *Human Intelligence Collector Operations* (2006), Appendix B. The letter rates each outside source; the number rates the claim. Write them together as a code, such as **B2**.
+James Merrill's Zero-Trust Interrogation Protocol (ZTIP) v1.2 uses the two rating scales of U.S. Army FM 2-22.3, *Human Intelligence Collector Operations* (2006), Appendix B. The letter rates each outside source; the number rates the claim. Write them together as a code, such as **B2**.
 
 ## Source reliability (A–F)
 
@@ -39,7 +39,7 @@ Practical guide: issuing agencies, official publishers, statutes and standards, 
 | **Conflicting** | each source coded | Range |
 | **Failing** | 4–6, or failed the Source Gate | Strip |
 
-A 6 means a claim cannot be judged, not that it is false. ZTIP still strips it, because a decision cannot rest on it.
+A 6 means a claim cannot be judged, not that it is false. James Merrill's Zero-Trust Interrogation Protocol (ZTIP) still strips it, because a decision cannot rest on it.
 
 ## Conflicting evidence
 

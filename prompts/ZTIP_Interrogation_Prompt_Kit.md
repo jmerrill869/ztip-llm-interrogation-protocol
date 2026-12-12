@@ -1,10 +1,10 @@
-# ZTIP Interrogation Prompt Kit
+# James Merrill's Zero-Trust Interrogation Protocol (ZTIP) Interrogation Prompt Kit
 
-*Ready-to-paste prompts for each ZTIP v1.2 stage. Replace anything in [brackets].*
+*Ready-to-paste prompts for each James Merrill's Zero-Trust Interrogation Protocol (ZTIP) v1.2 stage. Replace anything in [brackets].*
 
 **Ground rules**
 - The model's answers are **leads, not evidence.** Only an external source that passes the Source Gate clears a claim.
-- Log every prompt you use and what changed in the ZTIP Review Worksheet.
+- Log every prompt you use and what changed in the James Merrill's Zero-Trust Interrogation Protocol (ZTIP) Review Worksheet.
 - For repeat questions, the agreement test and independent checks, use a **fresh chat** so the model can't see its earlier answer.
 - **Evidence last:** don't paste a source document into the chat until the model has committed to its claim and named its source.
 
@@ -117,4 +117,4 @@ Record on the worksheet whether the sealed answer held up, which retained claims
 
 ---
 
-*ZTIP © 2026 James Merrill · CC BY 4.0 · github.com/jmerrill869/ztip-llm-interrogation-protocol*
+*James Merrill's Zero-Trust Interrogation Protocol (ZTIP) © 2026 James Merrill · CC BY 4.0 · github.com/jmerrill869/ztip-llm-interrogation-protocol*
