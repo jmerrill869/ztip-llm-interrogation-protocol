@@ -1,4 +1,4 @@
-# ZTIP: Zero-Trust Interrogation Protocol
+# James Merrill's Zero-Trust Interrogation Protocol (ZTIP)
 
 **A method for checking AI answers before you rely on them.**
 
@@ -6,17 +6,17 @@ Author: James Merrill · Version 1.2 · December 2026
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25026656.svg)](https://doi.org/10.5281/zenodo.25026656) [![Hugging Face Space](https://img.shields.io/badge/%F0%9F%A4%97%20Live%20demo-Hugging%20Face-yellow)](https://huggingface.co/spaces/Jmerrill86/ZTIP)
 
-**Live demo:** try ZTIP in your browser at [huggingface.co/spaces/Jmerrill86/ZTIP](https://huggingface.co/spaces/Jmerrill86/ZTIP) (bring your own Anthropic API key).
+**Live demo:** try James Merrill's Zero-Trust Interrogation Protocol (ZTIP) in your browser at [huggingface.co/spaces/Jmerrill86/ZTIP](https://huggingface.co/spaces/Jmerrill86/ZTIP) (bring your own Anthropic API key).
 
 📄 **[Read the manuscript, v1.2 (PDF)](ZTIP_Research_Manuscript_v1.2.pdf)**
 
-**What's new in v1.2:** each interrogation technique is now tied to published, non-coercive doctrine and research (U.S. Army FM 2-22.3, the High-Value Detainee Interrogation Group, Strategic Use of Evidence, the Scharff technique and the PEACE model). Evidence is graded on FM 2-22.3's source reliability (A–F) and information credibility (1–6) scales; the model sees evidence only after it commits to an answer; an agreement test checks whether it accepts planted false claims; and a sixth stage, Evaluate, logs whether sealed answers held up. The paper was run through ZTIP v1.2 before release; see the [review record](reviews/ZTIP_v1.2_Self_Review_Record.md). [Version 1.1](ZTIP_Research_Manuscript_v1.1.pdf) and [version 1.0](ZTIP_Research_Manuscript_v1.0.pdf) are kept for reference.
+**What's new in v1.2:** each interrogation technique is now tied to published, non-coercive doctrine and research (U.S. Army FM 2-22.3, the High-Value Detainee Interrogation Group, Strategic Use of Evidence, the Scharff technique and the PEACE model). Evidence is graded on FM 2-22.3's source reliability (A–F) and information credibility (1–6) scales; the model sees evidence only after it commits to an answer; an agreement test checks whether it accepts planted false claims; and a sixth stage, Evaluate, logs whether sealed answers held up. The paper was run through James Merrill's Zero-Trust Interrogation Protocol (ZTIP) v1.2 before release; see the [review record](reviews/ZTIP_v1.2_Self_Review_Record.md). [Version 1.1](ZTIP_Research_Manuscript_v1.1.pdf) and [version 1.0](ZTIP_Research_Manuscript_v1.0.pdf) are kept for reference.
 
 ---
 
 ## What it is
 
-Generative AI produces answers that sound authoritative whether or not they are true. ZTIP is a human-accountable review protocol that treats every material claim in an AI output as unverified until it is traced to a real source that actually supports it.
+Generative AI produces answers that sound authoritative whether or not they are true. James Merrill's Zero-Trust Interrogation Protocol (ZTIP) is a human-accountable review protocol that treats every material claim in an AI output as unverified until it is traced to a real source that actually supports it.
 
 It combines two disciplines:
 - **Zero-trust security:** never trust, always verify.
@@ -24,7 +24,7 @@ It combines two disciplines:
 
 ## The six stages
 
-![ZTIP six-stage workflow](ztip_workflow.png)
+![James Merrill's Zero-Trust Interrogation Protocol (ZTIP) six-stage workflow](ztip_workflow.png)
 
 1. **Scope Check (Reframe Loop):** confirm the prompt has measurable criteria; reframe it if not.
 2. **Break Down & Interrogate:** isolate every material claim and question the model on each, showing it evidence only after it commits to an answer.
@@ -33,9 +33,9 @@ It combines two disciplines:
 5. **Confidence & Sealing:** strip failed claims, rate confidence, and sign off on an auditable sealed response.
 6. **Evaluate:** log whether the sealed answer held up, to calibrate grades and source ratings over time.
 
-## Use ZTIP
+## Use James Merrill's Zero-Trust Interrogation Protocol (ZTIP)
 
-ZTIP is a review method you can apply by hand to any AI output, or run inside Claude with the plugin.
+James Merrill's Zero-Trust Interrogation Protocol (ZTIP) is a review method you can apply by hand to any AI output, or run inside Claude with the plugin.
 
 | Resource | Formats |
 |---|---|
@@ -47,9 +47,9 @@ ZTIP is a review method you can apply by hand to any AI output, or run inside Cl
 
 ## Status
 
-ZTIP is an emerging methodology. It has not yet been validated at enterprise scale. Section 6 of the manuscript sets out the evaluation plan.
+James Merrill's Zero-Trust Interrogation Protocol (ZTIP) is an emerging methodology. It has not yet been validated at enterprise scale. Section 6 of the manuscript sets out the evaluation plan.
 
-**Pilot test (December 2026):** a blind A/B pilot of ZTIP v1.0 against plain Claude (37 unique questions, 54 answers per arm across three runs) found 1 false claim under ZTIP against 10 without it. On the hard question set, ZTIP made 0 false claims against 2.9 per 10 answers for plain Claude without web search. Read the [pilot results](evaluation/pilot-2026-12/RESULTS.md); the test scripts, questions and graded raw files are in the same folder.
+**Pilot test (December 2026):** a blind A/B pilot of James Merrill's Zero-Trust Interrogation Protocol (ZTIP) v1.0 against plain Claude (37 unique questions, 54 answers per arm across three runs) found 1 false claim under James Merrill's Zero-Trust Interrogation Protocol (ZTIP) against 10 without it. On the hard question set, James Merrill's Zero-Trust Interrogation Protocol (ZTIP) made 0 false claims against 2.9 per 10 answers for plain Claude without web search. Read the [pilot results](evaluation/pilot-2026-12/RESULTS.md); the test scripts, questions and graded raw files are in the same folder.
 
 ## How to cite
 

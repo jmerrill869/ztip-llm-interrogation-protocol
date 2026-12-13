@@ -1,6 +1,6 @@
-# ZTIP Review Worksheet
+# James Merrill's Zero-Trust Interrogation Protocol (ZTIP) Review Worksheet
 
-*Zero-Trust Interrogation Protocol v1.2. Complete one worksheet per AI output under review.*
+*James Merrill's Zero-Trust Interrogation Protocol (ZTIP) v1.2. Complete one worksheet per AI output under review.*
 
 ---
 
@@ -94,4 +94,4 @@ Complete after the decision has been made.
 
 ---
 
-*ZTIP © 2026 James Merrill · CC BY 4.0 · github.com/jmerrill869/ztip-llm-interrogation-protocol*
+*James Merrill's Zero-Trust Interrogation Protocol (ZTIP) © 2026 James Merrill · CC BY 4.0 · github.com/jmerrill869/ztip-llm-interrogation-protocol*
