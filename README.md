@@ -51,6 +51,8 @@ James Merrill's Zero-Trust Interrogation Protocol (ZTIP) is an emerging methodol
 
 **Pilot test (December 2026):** a blind A/B pilot of James Merrill's Zero-Trust Interrogation Protocol (ZTIP) v1.0 against plain Claude (37 unique questions, 54 answers per arm across three runs) found 1 false claim under James Merrill's Zero-Trust Interrogation Protocol (ZTIP) against 10 without it. On the hard question set, James Merrill's Zero-Trust Interrogation Protocol (ZTIP) made 0 false claims against 2.9 per 10 answers for plain Claude without web search. Read the [pilot results](evaluation/pilot-2026-12/RESULTS.md); the test scripts, questions and graded raw files are in the same folder.
 
+**First live demo run (December 12, 2026):** the [Hugging Face Space](https://huggingface.co/spaces/Jmerrill86/ZTIP) answered a SAM registration question with 0 false claims retained. It stripped one true claim because it had only seen search snippets, so the Space now reads every source page before a claim can pass. See the [demo run write-up](evaluation/demo-runs/2026-12-12-sam-registration.md).
+
 ## How to cite
 
 Merrill, J. (2026). *ZTIP: Zero-Trust Interrogation Protocol — A method for checking AI answers before you rely on them* (Version 1.2) [Preprint]. Zenodo. https://doi.org/10.5281/zenodo.25067145
