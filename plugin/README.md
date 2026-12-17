@@ -7,7 +7,7 @@ Manuscript and pilot: DOI 10.5281/zenodo.25026656 (all versions) · Repo: https:
 ## What's in this bundle
 
 - `ztip.plugin` — installable Claude plugin. Open the file in the Claude app and accept the plugin.
-- `claude-plugin/` — the plugin source (skill, references, plugin.json).
+- `source/` — the plugin source (skill, references, plugin.json).
 - `muse-skill/ztip/` — the same protocol as a Muse custom skill. Copy the `ztip` folder into `~/workspace/custom-skills/`.
 
 ## Use

@@ -2,7 +2,9 @@
 
 **A method for checking AI answers before you rely on them.**
 
-Author: James Merrill · Version 1.2 · December 2026
+Author: James Merrill · Version 1.2.1 · December 2026
+
+Version 1.2.1 is the current release: the v1.2 protocol and manuscript, unchanged, plus the first pilot test results.
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25026656.svg)](https://doi.org/10.5281/zenodo.25026656) [![Hugging Face Space](https://img.shields.io/badge/%F0%9F%A4%97%20Live%20demo-Hugging%20Face-yellow)](https://huggingface.co/spaces/Jmerrill86/ZTIP)
 
@@ -32,6 +34,15 @@ It combines two disciplines:
 4. **Grade the Evidence:** rate each source A–F and each claim 1–6 (FM 2-22.3, Appendix B); document conflicting sources as ranges.
 5. **Confidence & Sealing:** strip failed claims, rate confidence, and sign off on an auditable sealed response.
 6. **Evaluate:** log whether the sealed answer held up, to calibrate grades and source ratings over time.
+
+## The four operating modes
+
+STANDARD is the default.
+
+- **STANDARD:** sealed response plus the full review record
+- **SILENT:** sealed response only; the record goes to a review log
+- **HARD_GATE:** withholds the answer if confidence is low or the key claims are stripped, and lists what a human must check
+- **OFF:** normal answer, no protocol
 
 ## Use James Merrill's Zero-Trust Interrogation Protocol (ZTIP)
 
