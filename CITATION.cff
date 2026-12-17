@@ -1,15 +1,18 @@
 cff-version: 1.2.0
-message: "If you use or reference ZTIP, please cite it as below."
+message: "If you use or reference James Merrill's Zero-Trust Interrogation Protocol (ZTIP), please cite it as below."
 type: report
-title: "ZTIP: Zero-Trust Interrogation Protocol — A Method for Checking AI Answers Before You Rely on Them"
+title: "James Merrill's Zero-Trust Interrogation Protocol (ZTIP) — A Method for Checking AI Answers Before You Rely on Them"
 authors:
   - family-names: Merrill
     given-names: James
-version: "1.2"
-date-released: 2026-12-10
+version: "1.2.1"
+date-released: 2026-12-11
 license: CC-BY-4.0
-doi: "10.5281/zenodo.25067145"
+doi: "10.5281/zenodo.25098149"
 identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25098149"
+    description: "Version 1.2.1 on Zenodo (manuscript v1.2 and pilot results)"
   - type: doi
     value: "10.5281/zenodo.25067145"
     description: "Version 1.2 on Zenodo"

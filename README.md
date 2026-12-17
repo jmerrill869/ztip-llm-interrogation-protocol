@@ -55,7 +55,7 @@ James Merrill's Zero-Trust Interrogation Protocol (ZTIP) is an emerging methodol
 
 ## How to cite
 
-Merrill, J. (2026). *ZTIP: Zero-Trust Interrogation Protocol — A method for checking AI answers before you rely on them* (Version 1.2) [Preprint]. Zenodo. https://doi.org/10.5281/zenodo.25067145
+Merrill, J. (2026). *James Merrill's Zero-Trust Interrogation Protocol (ZTIP) — A method for checking AI answers before you rely on them* (Version 1.2.1) [Preprint]. Zenodo. https://doi.org/10.5281/zenodo.25098149
 
 To cite all versions, use the concept DOI [10.5281/zenodo.25026656](https://doi.org/10.5281/zenodo.25026656), which always points to the latest version.
 
